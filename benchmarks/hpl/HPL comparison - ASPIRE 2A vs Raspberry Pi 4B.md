@@ -8,7 +8,7 @@ Recorded 9 December 2026. Updated 9 December 2026 with the revised Raspberry Pi 
 - Rpeak for both is taken at the **default clock**: ASPIRE 2A at its 2.0 GHz base clock, the Pi at 1.8 GHz.
 - **Rpeak ratio (ASPIRE ÷ Pi) = 4.4×** (128.0 vs 28.8 GFLOPS).
 - **Rmax ratio (ASPIRE ÷ Pi) = 11.9–12.1×**. Best vs best (NB = 196) is **12.1×** (193.8 vs 16.03 GFLOPS).
-- **Rmax / Rpeak:** Pi **52–56%**. ASPIRE **142–151%**, which is above 100% because its 4 cores boosted well past the 2.0 GHz base clock (see *Why ASPIRE is above 100%*).
+- **Rmax / Rpeak:** Pi **52–56%**. ASPIRE **142–151%**, which is above 100% because its 4 cores boosted well past the 2.0 GHz base clock.
 
 ## Rpeak
 
@@ -43,17 +43,6 @@ Rpeak = cores × clock × double-precision FLOPs per cycle per core.
 | ASPIRE 2A | 32.0 | 45.6 |
 | Raspberry Pi 4B | 7.2 | 3.8 |
 | **Ratio** | **4.4×** | **12.1×** |
-
-## Why ASPIRE is above 100%
-
-- **Boosted clock:** ASPIRE's Rmax is higher than its base-clock Rpeak. Only 4 of the node's 128 cores were busy, so they boosted to a measured **3.54–3.62 GHz** during the solve, not 2.0 GHz.
-- **When base clock fits:** base-clock Rpeak is the official figure, the one the TOP500 list uses. It is the right efficiency yardstick for a full-node run, not for 4 cores.
-- **Measured-clock reference:** at the measured clock, ASPIRE's Rpeak is 226.4–231.8 GFLOPS. That gives an Rpeak ratio of **7.9–8.0×**, ASPIRE efficiency of **80–85%**, and the same Rmax ratio of about 12×.
-
-## Why the Rmax ratio (12×) is bigger than the Rpeak ratio (4.4×)
-
-- **Higher clock:** ASPIRE's 4 cores ran at about 3.6 GHz, roughly 2× the Pi's 1.8 GHz. The default-clock Rpeak doesn't count this.
-- **Higher efficiency:** ASPIRE turned more of its peak into real throughput (about 81% at its measured clock, against about 54% for the Pi). The 4 cores had the node's large caches and memory bandwidth to themselves, and OpenBLAS used tuned Zen 3 kernels.
 
 ## Test setup
 
