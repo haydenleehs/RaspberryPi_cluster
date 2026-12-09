@@ -47,7 +47,7 @@ much faster more cores make a job, and where the limits are.
 |---|---|
 | [`demo_setup/`](demo_setup) | **Start here to build the cluster.** A step-by-step guide in 5 parts: flashing the SD cards, networking, SLURM, NFS, the π demo, the LED displays, and a pre-demo health check script. |
 | [`simulation/`](simulation) | **Demos** with interactive web pages: wing (aerofoil) design by brute-force search, by genetic algorithm, and a Monte Carlo turbulence test. |
-| [`benchmarks/`](benchmarks) | **Performance measurements:** HPL (compute), STREAM (memory), OSU (network) and a Monte Carlo π speedup test, with the results from this cluster. |
+| [`benchmarks/`](benchmarks) | **Performance measurements:** STREAM (memory), OSU (network) and a Monte Carlo π speedup test, with the results from this cluster. |
 
 Every folder has its own README with details, results and how to run it.
 
@@ -57,7 +57,6 @@ Every folder has its own README with details, results and how to run it.
 
 | What | Result | Where |
 |---|---|---|
-| Compute speed (HPL) | **57.1 GFLOPS** on 16 cores; 3.45× faster than 1 Pi | [`benchmarks/hpl`](benchmarks/hpl) |
 | Brute-force wing search | 622,545 designs tested in **66.8 s** on 16 cores, vs 270 s on 4 cores (**4.0×** faster) | [`simulation/aero`](simulation/aero) |
 | Genetic algorithm | Found the **2nd-best of 622,545** wing designs with about 12 % of the work | [`simulation/aero_evolve`](simulation/aero_evolve) |
 | Amdahl's law | A fixed 5 s serial step limits the π demo to **1.9×** faster on 16 cores | [`benchmarks/pi`](benchmarks/pi) |
@@ -107,7 +106,7 @@ and the scripts use those paths. This repo groups them into folders:
 | In this repo | On the cluster |
 |---|---|
 | `simulation/aero`, `simulation/aero_evolve`, `simulation/aero_turb` | `/clusterfs/aero`, `/clusterfs/aero_evolve`, `/clusterfs/aero_turb` |
-| `benchmarks/hpl`, `benchmarks/osu`, `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/hpl`, `/clusterfs/osu`, `/clusterfs/pi`, `/clusterfs/stream` |
+| `benchmarks/osu`, `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/osu`, `/clusterfs/pi`, `/clusterfs/stream` |
 | `demo_setup/led` | `/clusterfs/led` |
 | `demo_setup/Part-5-demo-check/demo_check.sh` | `~/demo_check.sh` on the login node |
 
