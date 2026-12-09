@@ -59,7 +59,7 @@ Rpeak = cores × clock × double-precision FLOPs per cycle per core.
 
 | | ASPIRE 2A | Raspberry Pi 4B |
 |---|---|---|
-| Node | `x1001c4s7b0n1`, whole node reserved (PBS job 26438609) | compute node 1 (picluster-node01) |
+| Node | 1 compute node, whole node reserved | compute node 1 (picluster-node01) |
 | Cores used | 4 of 128 (pinned to CPUs 0–3), 1 thread per rank | 4 of 4 |
 | HPL | netlib HPL 2.3, OpenBLAS 0.3.34, MPICH 5.0.2 | not yet recorded |
 | HPL settings | `WR01R2C4` (Pi settings) | `WR01R2C4` |
@@ -89,6 +89,6 @@ Both systems used the same HPL input settings:
 
 ## Sources
 
-- ASPIRE 2A results: `README.md` in `/scratch/users/astar/ares/stuleehs/hpl` (copy in `~/hpl_benchmark/README.md`)
+- ASPIRE 2A results: the HPL run's own README on ASPIRE 2A
 - Raspberry Pi results: `HPL_Benchmark_Comparison.docx`, updated version (test results 1–3 and HPL output screenshots)
 - Cortex-A72 FLOPs per cycle: [Arm Community, Cortex-A72 maximum theoretical Linpack performance R_peak](https://community.arm.com/support-forums/f/high-performance-computing-forum/47220/cortex-a72-maximum-theoretical-linpack-performance-r_peak/176269)
