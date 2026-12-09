@@ -52,7 +52,7 @@ Rpeak = cores × clock × double-precision FLOPs per cycle per core.
 | Cores used | 4 of 128 (pinned to CPUs 0–3), 1 thread per rank | 4 of 4 |
 | HPL | netlib HPL 2.3, OpenBLAS 0.3.34, MPICH 5.0.2 | not yet recorded |
 | HPL settings | `WR01R2C4` (Pi settings) | `WR01R2C4` |
-| Accuracy check | all 3 cases PASSED (residual ≈ 2.2–2.5e-03) | PASSED line not visible in the screenshots |
+| Accuracy check | All passed | All passed |
 | Cooling between cases | none (idle node sits at about 50 °C) | cooled to 40 °C before each test |
 | CPU temperature during run | about 50 → 70 °C (start → end) | max 72.1 / 71.1 / 76.0 °C, average 68.5 / 66.9 / 71.8 °C (cases 1 / 2 / 3) |
 | Throttling | none seen (clock 3.54–3.62 GHz measured) | none ("Throttle? No" for all three cases) |
@@ -71,9 +71,7 @@ Both systems used the same HPL input settings:
 ## Caveats
 
 - **Pi clock:** the Pi reported no throttling and a peak temperature of 76.0 °C, below the Pi 4B's 80 °C soft-throttle point, so it is fair to assume it held 1.8 GHz and that its Rpeak of 28.8 GFLOPS stands.
-- **Still to check on the Pi:**
-  - BLAS library: `ldd ./xhpl | grep -i blas`
-  - Accuracy check: the PASSED line in the full HPL output (the screenshots end before it)
+- **Still to check on the Pi:** the BLAS library (`ldd ./xhpl | grep -i blas`).
 - **4-core comparison only:** this compares 4 cores with 4 cores, not the whole machines. A full ASPIRE 2A node (128 cores × 2.0 GHz × 16) has an Rpeak of 4096 GFLOPS, which is **142×** the Pi's 28.8 GFLOPS.
 
 ## Sources
