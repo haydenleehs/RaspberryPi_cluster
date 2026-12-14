@@ -74,8 +74,5 @@ Both systems used the same HPL input settings:
 - **Still to check on the Pi:** the BLAS library (`ldd ./xhpl | grep -i blas`).
 - **4-core comparison only:** this compares 4 cores with 4 cores, not the whole machines. A full ASPIRE 2A node (128 cores × 2.0 GHz × 16) has an Rpeak of 4096 GFLOPS, which is **142×** the Pi's 28.8 GFLOPS.
 
-## Sources
 
-- ASPIRE 2A results: the HPL run's own README on ASPIRE 2A
-- Raspberry Pi results: `HPL_Benchmark_Comparison.docx`, updated version (test results 1–3 and HPL output screenshots)
-- Cortex-A72 FLOPs per cycle: [Arm Community, Cortex-A72 maximum theoretical Linpack performance R_peak](https://community.arm.com/support-forums/f/high-performance-computing-forum/47220/cortex-a72-maximum-theoretical-linpack-performance-r_peak/176269)
+
