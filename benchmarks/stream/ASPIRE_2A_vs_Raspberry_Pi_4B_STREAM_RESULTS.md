@@ -2,7 +2,7 @@
 
 STREAM 5.10, built with GCC 14.2.0 on both machines. Best Rate in MB/s, **average (mean) of 3 runs** per thread count on both machines.
 - **Raspberry Pi 4** (node01, job 435): 4 × Cortex-A72 at 1.8 GHz, 8 GB LPDDR4-3200; 20,000,000-element arrays; `OMP_PROC_BIND=true`.
-- **ASPIRE 2A**: 2 × AMD EPYC 7713 (128 cores); 400,000,000-element arrays; `OMP_PLACES=cores`, `OMP_PROC_BIND=spread`. Run 1 in PBS job 26442005 (9 Dec 2026), runs 2–3 in job 26492815 (14 Dec 2026, a different node). All 24 runs printed "Solution Validates".
+- **ASPIRE 2A**: 2 × AMD EPYC 7713 (128 cores); 400,000,000-element arrays; `OMP_PLACES=cores`, `OMP_PROC_BIND=spread`. Run 1 in PBS job (9 Dec 2026), runs 2–3 in job (14 Dec 2026, a different node). All 24 runs printed "Solution Validates".
 
 | Machine | Threads | Copy (MB/s) | Scale (MB/s) | Add (MB/s) | Triad (MB/s) |
 |---|---:|---:|---:|---:|---:|
