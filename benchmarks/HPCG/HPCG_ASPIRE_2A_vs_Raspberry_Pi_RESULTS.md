@@ -2,7 +2,7 @@
 
 HPCG 3.1 reference code on both machines: the same tarball and patch (SHA-256 checked), GCC 14.2.0, `-O3 -ffast-math -ftree-vectorize -fopenmp` plus a flag tuning for each CPU, the same `hpcg.dat` (104 × 104 × 104 per rank, 1800 s), 1 thread per rank, ranks pinned to cores 0–3, nodes reserved exclusively. One run per layout on each machine; every run says "HPCG result is VALID".
 
-- **ASPIRE 2A:** 2 × AMD EPYC 7713 (128 cores) per node, `-march=znver3`, Cray MPICH 8.1.15, Slingshot network. PBS jobs 26449328 and 26449329, 10 Dec 2026.
+- **ASPIRE 2A:** 2 × AMD EPYC 7713 (128 cores) per node, `-march=znver3`, Cray MPICH 8.1.15, Slingshot network.
 - **Raspberry Pi 4:** 4 × Cortex-A72 at 1.8 GHz, 8 GB LPDDR4 (node01, node02), `-mcpu=cortex-a72`, Open MPI 5.0.7, Gigabit Ethernet. Slurm, 14 Dec 2026.
 
 GFLOP/s is HPCG's official rating ("HPCG result is VALID with a GFLOP/s rating of="); higher is faster.
