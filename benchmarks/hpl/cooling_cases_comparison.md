@@ -5,7 +5,8 @@ throttle flags logged every ~2 s. Both runs started from the same 32.1 °C idle 
 
 ## Graph
 
-![CPU temperature and ARM clock during HPL: acrylic vs aluminium heatsink case](cooling_comparison.png)
+<img width="1420" height="887" alt="image" src="https://github.com/user-attachments/assets/91e96fcf-9a2d-49af-af5e-ff201072c308" />
+
 
 Top: CPU temperature (dashed line = 80 °C soft throttle limit). Bottom: ARM clock. Both cases held
 1800 MHz for the whole HPL run. The dips before and after are the normal idle clock, not throttling.
