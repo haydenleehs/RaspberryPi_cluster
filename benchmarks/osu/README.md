@@ -8,14 +8,17 @@ message takes (*latency*), how much data per second a big message can carry
 (*collectives*).
 
 Every run places **one rank per node**, so all traffic goes over the network,
-not through shared memory inside one Pi. The scripts set
+not through shared memory inside one Pi. The runs set
 `OMPI_MCA_btl_tcp_if_include=eth0` to force MPI onto the cluster's wired LAN.
+
+Only the results are kept here; the job scripts, raw output, compiled
+benchmarks and OSU source code have been removed from this repo.
 
 ---
 
 ## Results
 
-### Point-to-point: node01 ↔ node02 (`osu-pt2pt-22.out`, `osu-pt2pt-28.out`)
+### Point-to-point: node01 ↔ node02
 
 | Message size | Latency | Bandwidth |
 |---|---|---|
@@ -40,7 +43,7 @@ at full speed. For messages of 64 KB and above it drops back to about
 **117 MB/s**, the same as one direction. So large two-way transfers don't
 get the full-duplex benefit on this setup.
 
-### Every pair of nodes (`osu-pairs-24.out`)
+### Every pair of nodes
 
 1 MB bandwidth between every pair of nodes:
 
@@ -53,7 +56,7 @@ get the full-duplex benefit on this setup.
 All six links are the same, within 0.04 MB/s. There are no bad cables or slow
 switch ports.
 
-### Collectives: all 4 nodes (`osu-coll-23.out`)
+### Collectives: all 4 nodes
 
 | Operation | Small message | 1 KB | 1 MB |
 |---|---|---|---|
@@ -64,52 +67,3 @@ switch ports.
 Any operation that synchronises the whole cluster costs at least about **0.1 ms**.
 That's why the demos in `simulation/` avoid communicating inside their main
 loops.
-
----
-
-## Files
-
-| File | Role |
-|---|---|
-| `osu_pt2pt.sh` | SLURM: 2 nodes; `osu_latency`, `osu_bw`, `osu_bibw` over all message sizes |
-| `osu_pairs.sh` | SLURM: 4 nodes; 1 MB `osu_bw` between every pair of nodes |
-| `osu_coll.sh` | SLURM: 4 nodes; `osu_barrier`, `osu_allreduce`, `osu_alltoall` (1 B – 1 MB) |
-| `osu-*.out` | Results from the runs above |
-| `libexec/osu-micro-benchmarks/mpi/` | The compiled benchmark programs |
-| `osu-micro-benchmarks-7.5/` | The OSU source code and build files |
-
----
-
-## How to run it
-
-### 1. Build (once)
-
-```bash
-sudo apt update && sudo apt install -y build-essential openmpi-bin libopenmpi-dev
-```
-
-```bash
-cd /clusterfs/osu/osu-micro-benchmarks-7.5 && ./configure CC=mpicc CXX=mpicxx --prefix=/clusterfs/osu && make -j4 && make install
-```
-
-This installs the programs into `/clusterfs/osu/libexec/osu-micro-benchmarks/mpi/`,
-which is where the scripts look for them.
-
-### 2. Run
-
-```bash
-sbatch /clusterfs/osu/osu_pt2pt.sh
-```
-
-```bash
-sbatch /clusterfs/osu/osu_pairs.sh
-```
-
-```bash
-sbatch /clusterfs/osu/osu_coll.sh
-```
-
-Results go to `/clusterfs/osu/<job-name>-<jobid>.out`.
-
-If your cluster's network interface isn't called `eth0`, change
-`OMPI_MCA_btl_tcp_if_include` in the scripts. Check the name with `ip -br addr`.

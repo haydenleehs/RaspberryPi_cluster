@@ -106,7 +106,7 @@ and the scripts use those paths. This repo groups them into folders:
 | In this repo | On the cluster |
 |---|---|
 | `simulation/aero`, `simulation/aero_evolve`, `simulation/aero_turb` | `/clusterfs/aero`, `/clusterfs/aero_evolve`, `/clusterfs/aero_turb` |
-| `benchmarks/osu`, `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/osu`, `/clusterfs/pi`, `/clusterfs/stream` |
+| `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/pi`, `/clusterfs/stream` |
 | `demo_setup/led` | `/clusterfs/led` |
 | `demo_setup/Part-5-demo-check/demo_check.sh` | `~/demo_check.sh` on the login node |
 
