@@ -80,6 +80,9 @@ cat > /etc/systemd/system/slurmd-resync.service <<'X'
 Description=Restart slurmd after first NTP sync (stale boot clock breaks munge)
 [Service]
 Type=oneshot
+# stay "active" after running, else the .path unit (file still exists) re-fires
+# in a loop and slurmd hits systemd's start limit
+RemainAfterExit=yes
 ExecStart=/bin/systemctl try-restart slurmd.service
 X
 systemctl daemon-reload
