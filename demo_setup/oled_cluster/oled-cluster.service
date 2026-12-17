@@ -1,0 +1,14 @@
+[Unit]
+Description=Pi cluster stats on SH1106 OLED
+After=network-online.target slurmctld.service
+Wants=network-online.target
+
+[Service]
+User=minhcluster
+WorkingDirectory=/clusterfs/oled_cluster
+ExecStart=/clusterfs/oled_cluster/stats_env/bin/python /clusterfs/oled_cluster/cluster_stats.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

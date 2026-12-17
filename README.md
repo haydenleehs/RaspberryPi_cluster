@@ -38,6 +38,7 @@ much faster more cores make a job, and where the limits are.
 | Network | Gigabit Ethernet switch; private LAN `10.0.0.0/24` |
 | Software | Raspberry Pi OS Lite (64-bit), SLURM + munge, OpenMPI, Python 3 with NumPy and mpi4py, NFS |
 | Displays | 4 × MAX7219 8×8 LED matrices, one per compute node. When idle they spell **NSCC**; under load each shows one bar per CPU core. |
+| Status screen | 1.3" SH1106 I2C OLED on the login node, rotating through a cluster summary, per-node state/load/temperature, and login node stats. |
 
 ---
 
@@ -45,7 +46,7 @@ much faster more cores make a job, and where the limits are.
 
 | Folder | What's inside |
 |---|---|
-| [`demo_setup/`](demo_setup) | **Start here to build the cluster.** A step-by-step guide in 5 parts: flashing the SD cards, networking, SLURM, NFS, the π demo, the LED displays, and a pre-demo health check script. |
+| [`demo_setup/`](demo_setup) | **Start here to build the cluster.** A step-by-step guide in 6 parts: flashing the SD cards, networking, SLURM, NFS, the π demo, the LED displays, a pre-demo health check script, and the OLED status screen. |
 | [`simulation/`](simulation) | **Demos** with interactive web pages: wing (aerofoil) design by brute-force search, by genetic algorithm, and a Monte Carlo turbulence test. |
 | [`benchmarks/`](benchmarks) | **Performance measurements:** STREAM (memory), OSU (network) and a Monte Carlo π speedup test, with the results from this cluster. |
 
@@ -108,6 +109,7 @@ and the scripts use those paths. This repo groups them into folders:
 | `simulation/aero`, `simulation/aero_evolve`, `simulation/aero_turb` | `/clusterfs/aero`, `/clusterfs/aero_evolve`, `/clusterfs/aero_turb` |
 | `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/pi`, `/clusterfs/stream` |
 | `demo_setup/led` | `/clusterfs/led` |
+| `demo_setup/oled_cluster` | `/clusterfs/oled_cluster` (plus its `stats_env` virtual environment, not in the repo) |
 | `demo_setup/Part-5-demo-check/demo_check.sh` | `~/demo_check.sh` on the login node |
 
 To copy a project back onto a cluster, copy its folder into `/clusterfs`, for example:
