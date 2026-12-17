@@ -1,4 +1,4 @@
-# Raspberry Pi HPC Demo Cluster Build Guide - Part 6 (OLED cluster display)
+# Raspberry Pi HPC Demo Cluster Build Guide - Part 5 (OLED cluster display)
 
 A small OLED screen on the **login node** that shows the whole cluster at a
 glance: how many nodes are up, the SLURM queue, and each compute node's state,
@@ -174,5 +174,5 @@ Reboot once and check the screen comes back by itself.
 | Image shifted 2 pixels sideways | Wrong driver the other way: SSD1306 driven as SH1106 | Set `OLED_DRIVER=ssd1306` |
 | `3c` missing from `i2cdetect` | Wiring or I2C not enabled | Check SDA/SCL aren't swapped, VCC is on 3.3V, and `ls /dev/i2c-1` exists |
 | Upside down | Mounting | `Environment=OLED_ROTATION=2` in the service |
-| Every node shows `DOWN` and `--` | Nodes unreachable, or `slurmd` down on them | See [Part 4 troubleshooting](Part-4.md#troubleshooting-a-node-shows-down-after-power-on) or run [`demo_check.sh --fix`](Part-5-demo-check) |
+| Every node shows `DOWN` and `--` | Nodes unreachable, or `slurmd` down on them | See [Part 4 troubleshooting](Part-4.md#troubleshooting-a-node-shows-down-after-power-on) or run [`demo_check.sh --fix`](Part-6-demo-check) |
 | `err: ...` on screen | A reading failed (shown instead of crashing) | Check `journalctl -u oled-cluster` |

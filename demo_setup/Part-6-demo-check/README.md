@@ -1,4 +1,4 @@
-# Part 5: Demo Check — Pre-Demo Health Check
+# Part 6: Demo Check — Pre-Demo Health Check
 
 [`demo_check.sh`](demo_check.sh) checks the whole cluster in one go before a
 demo: every node, SLURM, munge, the NFS share, the π demo files, a real test
@@ -17,7 +17,7 @@ Run it on **picluster-login** as `minhcluster`. First copy it from this folder
 to the login node's home folder (skip this if `~/demo_check.sh` is already there):
 
 ```bash
-cp ~/RaspberryPi_cluster/demo_setup/Part-5-demo-check/demo_check.sh ~/
+cp ~/RaspberryPi_cluster/demo_setup/Part-6-demo-check/demo_check.sh ~/
 ```
 
 Then make it executable, from your home folder:

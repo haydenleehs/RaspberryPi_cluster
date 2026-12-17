@@ -46,7 +46,7 @@ much faster more cores make a job, and where the limits are.
 
 | Folder | What's inside |
 |---|---|
-| [`demo_setup/`](demo_setup) | **Start here to build the cluster.** A step-by-step guide in 6 parts: flashing the SD cards, networking, SLURM, NFS, the π demo, the LED displays, a pre-demo health check script, and the OLED status screen. |
+| [`demo_setup/`](demo_setup) | **Start here to build the cluster.** A step-by-step guide in 6 parts: flashing the SD cards, networking, SLURM, NFS, the π demo, the LED displays, the OLED status screen, and a pre-demo health check script. |
 | [`simulation/`](simulation) | **Demos** with interactive web pages: wing (aerofoil) design by brute-force search, by genetic algorithm, and a Monte Carlo turbulence test. |
 | [`benchmarks/`](benchmarks) | **Performance measurements:** STREAM (memory), OSU (network) and a Monte Carlo π speedup test, with the results from this cluster. |
 
@@ -80,7 +80,7 @@ If the cluster is already built, log in to the login node, then:
 ./demo_check.sh
 ```
 It should end with **READY FOR DEMO**. See
-[Part 5](demo_setup/Part-5-demo-check) for details and `--fix`.
+[Part 6](demo_setup/Part-6-demo-check) for details and `--fix`.
 
 **2. Run a demo**, for example the wing design sweep on all 16 cores:
 ```bash
@@ -110,7 +110,7 @@ and the scripts use those paths. This repo groups them into folders:
 | `benchmarks/pi`, `benchmarks/stream` | `/clusterfs/pi`, `/clusterfs/stream` |
 | `demo_setup/led` | `/clusterfs/led` |
 | `demo_setup/oled_cluster` | `/clusterfs/oled_cluster` (plus its `stats_env` virtual environment, not in the repo) |
-| `demo_setup/Part-5-demo-check/demo_check.sh` | `~/demo_check.sh` on the login node |
+| `demo_setup/Part-6-demo-check/demo_check.sh` | `~/demo_check.sh` on the login node |
 
 To copy a project back onto a cluster, copy its folder into `/clusterfs`, for example:
 
