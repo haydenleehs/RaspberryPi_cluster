@@ -1,0 +1,40 @@
+global:
+  scrape_interval: 10s
+  evaluation_interval: 10s
+  external_labels:
+    cluster: picluster    # added to metrics sent to Grafana Cloud
+
+scrape_configs:
+  # node_exporter on every Pi. The `host` label is the short name shown on
+  # the Grafana dashboard.
+  - job_name: node
+    static_configs:
+      - targets: ['10.0.0.1:9100']
+        labels: {host: login}
+      - targets: ['10.0.0.2:9100']
+        labels: {host: node01}
+      - targets: ['10.0.0.3:9100']
+        labels: {host: node02}
+      - targets: ['10.0.0.4:9100']
+        labels: {host: node03}
+      - targets: ['10.0.0.5:9100']
+        labels: {host: node04}
+
+  - job_name: prometheus
+    static_configs:
+      - targets: ['127.0.0.1:9090']
+
+# BEGIN grafana-cloud (managed by setup_grafana_cloud.sh)
+remote_write:
+  - url: https://prometheus-prod-37-prod-ap-southeast-1.grafana.net/api/prom/push
+    basic_auth:
+      username_file: /etc/prometheus/grafana-cloud/username
+      password_file: /etc/prometheus/grafana-cloud/token
+    # Send only what the Pi Cluster dashboard uses (about 20 series per Pi),
+    # which keeps the cluster far inside the free tier's 10k series.
+    write_relabel_configs:
+      - source_labels: [__name__, device, mountpoint, mode]
+        regex: >-
+          (up|node_memory_(MemAvailable|MemTotal)_bytes|node_hwmon_temp_celsius|node_load(1|5|15)|node_cpu_scaling_frequency_hertz);.*|node_network_(receive|transmit)_bytes_total;eth0;;|node_filesystem_(avail|size)_bytes;[^;]*;/;|node_cpu_seconds_total;;;idle
+        action: keep
+# END grafana-cloud

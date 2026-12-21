@@ -14,6 +14,7 @@ Follow the parts in order:
 | [Part 4](Part-4.md) | 9 | Wire up and run the per-node MAX7219 LED load bars (code in [`led`](led)), plus troubleshooting for a node that shows DOWN |
 | [Part 5](Part-5.md) | 10 | Wire up a 1.3" I2C OLED on the login node that shows nodes up, the SLURM queue and each node's state, load and temperature (code in [`oled_cluster`](oled_cluster)) |
 | [Part 6](Part-6-demo-check) | — | Before each demo: run `demo_check.sh` to check every node, SLURM, NFS, a test job and the LEDs in one go |
+| [Part 7](Part-7-monitoring) | — | A live Grafana dashboard of every Pi (up/down, memory, temperature, load, CPU, clock, network, SD card) using Prometheus and node_exporter |
 
 Files are created with **vim** throughout; Part 1's *Conventions* section
 explains the steps.
