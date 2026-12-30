@@ -1,0 +1,1618 @@
+top - 15:18:03 up 30 min,  1 user,  load average: 0.17, 0.50, 0.37
+Tasks: 168 total,   2 running, 166 sleeping,   0 stopped,   0 zombie
+%Cpu0  :  9.1 us, 18.2 sy,  0.0 ni, 72.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu1  :  8.3 us, 16.7 sy,  0.0 ni, 75.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  :  9.1 us,  9.1 sy,  0.0 ni, 81.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  :  8.3 us,  8.3 sy,  0.0 ni, 83.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   7113.7 free,    238.7 used,    559.0 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7581.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  169248  14308  12888 R  66.7   0.2   0:00.08 simpleFoam
+   3364 minhclu+  20   0  112644   3096   2828 D  58.3   0.0   0:00.07 simpleFoam
+   3363 minhclu+  20   0  108516   2816   2568 D  50.0   0.0   0:00.06 simpleFoam
+   3366 minhclu+  20   0  109808   2936   2676 D  50.0   0.0   0:00.06 simpleFoam
+   3345 minhclu+  20   0  483156   9868   7344 S   8.3   0.1   0:00.04 prted
+
+top - 15:18:08 up 31 min,  1 user,  load average: 0.40, 0.54, 0.39
+Tasks: 168 total,   1 running, 167 sleeping,   0 stopped,   0 zombie
+%Cpu0  :  3.5 us,  3.1 sy,  0.0 ni, 92.4 id,  1.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu1  :  6.2 us,  2.7 sy,  0.0 ni, 91.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  :  1.6 us,  1.2 sy,  0.0 ni, 97.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  :  1.6 us,  2.3 sy,  0.0 ni, 95.5 id,  0.6 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   7097.2 free,    255.1 used,    559.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7564.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  287928 113532 104432 S   9.8   1.4   0:00.57 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   3.6   0.0   0:01.66 mem_monitor.sh
+    604 prometh+  20   0 1613448  24224  15024 S   2.0   0.3   0:32.05 prometheus-node
+    602 root      20   0   18512  11232   6656 S   1.2   0.1   0:36.97 python3
+    600 message+  20   0    8480   4680   3544 S   0.6   0.1   0:12.05 dbus-daemon
+   3329 minhclu+  20   0   10152   5344   3328 R   0.4   0.1   0:00.04 top
+      1 root      20   0   25100  14460  10420 S   0.2   0.2   0:07.26 systemd
+   3345 minhclu+  20   0  484340  10748   7496 S   0.2   0.1   0:00.05 prted
+
+top - 15:18:13 up 31 min,  1 user,  load average: 0.37, 0.53, 0.38
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 50.0 us, 21.9 sy,  0.0 ni, 25.3 id,  0.0 wa,  0.0 hi,  2.8 si,  0.0 st   %Cpu1  : 48.1 us, 20.2 sy,  0.0 ni, 31.3 id,  0.4 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 51.8 us, 22.4 sy,  0.0 ni, 25.4 id,  0.4 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 53.2 us, 20.7 sy,  0.0 ni, 25.9 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6911.2 free,    412.5 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7407.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  440584 183288 141116 R  72.9   2.3   0:03.72 simpleFoam
+   3363 minhclu+  20   0  440608 183200 140996 R  72.5   2.3   0:03.70 simpleFoam
+   3364 minhclu+  20   0  440616 183620 141424 R  70.3   2.3   0:03.60 simpleFoam
+   3365 minhclu+  20   0  440620 186840 144624 R  65.7   2.3   0:03.87 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   3.6   0.0   0:01.84 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   1.2   0.1   0:37.03 python3
+   3118 root      20   0       0      0      0 I   1.0   0.0   0:00.05 kworker/u16:3-nfsiod
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:00.30 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.48 kworker/u16:0-writeback
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.14 kworker/u16:1-rpciod
+   3345 minhclu+  20   0  484340  10800   7496 S   0.4   0.1   0:00.07 prted
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.06 ksoftirqd/0
+     15 root      20   0       0      0      0 I   0.2   0.0   0:01.14 rcu_preempt
+     45 root      20   0       0      0      0 S   0.2   0.0   0:00.07 kcompactd0
+    879 munge     20   0  202388   3104   2548 S   0.2   0.0   0:00.04 munged
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.05 top
+
+top - 15:18:18 up 31 min,  1 user,  load average: 0.66, 0.59, 0.40
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 69.6 us, 30.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st   %Cpu1  : 69.1 us, 30.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 70.6 us, 29.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 70.0 us, 30.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6863.7 free,    460.1 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7359.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  457088 203632 149196 R 100.0   2.5   0:08.89 simpleFoam
+   3363 minhclu+  20   0  456180 199044 145516 R  97.4   2.5   0:08.59 simpleFoam
+   3366 minhclu+  20   0  456464 199588 145776 R  97.0   2.5   0:08.59 simpleFoam
+   3364 minhclu+  20   0  457072 200412 146000 R  93.2   2.5   0:08.28 simpleFoam
+    604 prometh+  20   0 1613448  24144  15024 S   4.0   0.3   0:32.25 prometheus-node
+   3197 minhclu+  20   0    7692   3928   2908 S   3.6   0.0   0:02.02 mem_monitor.sh
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:12.16 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:07.32 systemd
+    602 root      20   0   18512  11232   6656 S   1.2   0.1   0:37.09 python3
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.06 top
+
+top - 15:18:23 up 31 min,  1 user,  load average: 0.92, 0.65, 0.42
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 75.4 us, 18.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 79.3 us, 20.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 81.2 us, 18.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 79.3 us, 20.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6728.4 free,    595.4 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7224.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  486192 232544 148988 R  98.4   2.9   0:13.23 simpleFoam
+   3366 minhclu+  20   0  485164 231156 148628 R  98.2   2.9   0:13.53 simpleFoam
+   3363 minhclu+  20   0  486348 231924 148504 R  97.0   2.9   0:13.47 simpleFoam
+   3365 minhclu+  20   0  486276 235772 152116 R  95.0   2.9   0:13.67 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.8   0.0   0:02.26 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.2   0.1   0:37.20 python3
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.16 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.32 kworker/u16:2-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.69 sshd-session
+   2185 root      20   0       0      0      0 I   0.2   0.0   0:00.07 kworker/0:1-events
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.15 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.06 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.07 top
+
+top - 15:18:28 up 31 min,  1 user,  load average: 1.33, 0.74, 0.45
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 68.4 us, 24.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 76.0 us, 24.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.4 us, 24.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.2 us, 25.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6719.3 free,    604.4 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7215.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  489688 235264 148504 R  96.4   2.9   0:18.31 simpleFoam
+   3365 minhclu+  20   0  493516 243012 152116 R  95.8   3.0   0:18.48 simpleFoam
+   3364 minhclu+  20   0  491952 238304 148988 R  95.6   3.0   0:18.03 simpleFoam
+   3366 minhclu+  20   0  487300 233292 148628 R  94.2   2.9   0:18.26 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.8   0.0   0:02.50 mem_monitor.sh
+    604 prometh+  20   0 1613448  24200  15024 S   4.0   0.3   0:32.45 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:37.33 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:12.27 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:07.38 systemd
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.34 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.17 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.4   0.1   0:00.09 top
+     15 root      20   0       0      0      0 I   0.2   0.0   0:01.17 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.49 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.07 kworker/u16:3-rpciod
+
+top - 15:18:33 up 31 min,  1 user,  load average: 1.55, 0.79, 0.47
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 67.7 us, 23.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  8.2 si,  0.0 st   %Cpu1  : 75.2 us, 24.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.0 us, 25.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.7 us, 26.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6721.7 free,    602.0 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7217.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  490000 235992 148628 R  99.0   2.9   0:23.23 simpleFoam
+   3364 minhclu+  20   0  492236 238588 148988 R  98.6   3.0   0:22.98 simpleFoam
+   3365 minhclu+  20   0  491768 241264 152116 R  97.0   3.0   0:23.35 simpleFoam
+   3363 minhclu+  20   0  488164 233740 148504 R  94.4   2.9   0:23.05 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.0   0.0   0:02.75 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.2   0.1   0:37.44 python3
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.20 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.19 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.09 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.07 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.70 sshd-session
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.50 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.35 kworker/u16:2-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.10 top
+
+top - 15:18:38 up 31 min,  1 user,  load average: 1.74, 0.84, 0.49
+Tasks: 167 total,   6 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.7 us, 24.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.2 si,  0.0 st   %Cpu1  : 74.4 us, 25.2 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.4 us, 24.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.9 us, 24.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6724.3 free,    599.4 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  493132 239484 148988 R  97.2   3.0   0:27.86 simpleFoam
+   3365 minhclu+  20   0  487196 236692 152116 R  96.2   3.0   0:28.18 simpleFoam
+   3366 minhclu+  20   0  492124 238116 148628 R  96.2   3.0   0:28.06 simpleFoam
+   3363 minhclu+  20   0  487880 233456 148504 R  90.0   2.9   0:27.57 simpleFoam
+    604 prometh+  20   0 1613448  24176  15024 S   4.8   0.3   0:32.69 prometheus-node
+   3197 minhclu+  20   0    7692   3928   2908 R   4.8   0.0   0:02.99 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:37.56 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:12.38 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:07.42 systemd
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.53 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.21 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.22 kworker/u16:1-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.08 ksoftirqd/0
+     46 root      20   0       0      0      0 S   0.2   0.0   0:00.07 kcompactd1
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.45 NetworkManager
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.10 kworker/u16:3-rpciod
+
+top - 15:18:43 up 31 min,  1 user,  load average: 1.92, 0.90, 0.51
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 67.7 us, 24.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.2 si,  0.0 st   %Cpu1  : 74.5 us, 25.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 71.4 us, 28.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.8 us, 26.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.7 free,    594.1 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  488012 234364 148988 R  99.0   2.9   0:32.83 simpleFoam
+   3365 minhclu+  20   0  491304 240800 152116 R  99.0   3.0   0:33.15 simpleFoam
+   3363 minhclu+  20   0  490908 236484 148504 R  98.6   3.0   0:32.52 simpleFoam
+   3366 minhclu+  20   0  490612 236604 148628 R  93.0   3.0   0:32.73 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.4   0.0   0:03.21 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:37.69 python3
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.56 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.23 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.12 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.4   0.1   0:00.12 top
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.36 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.23 kworker/u16:1-rpciod
+
+top - 15:18:48 up 31 min,  1 user,  load average: 2.09, 0.95, 0.53
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.9 us, 23.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.8 si,  0.0 st   %Cpu1  : 75.4 us, 24.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.0 us, 23.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.5 us, 26.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.3 free,    590.4 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  492824 239176 148988 R  96.4   3.0   0:37.68 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  95.8   2.9   0:37.34 simpleFoam
+   3365 minhclu+  20   0  488112 237608 152116 R  95.2   3.0   0:37.94 simpleFoam
+   3366 minhclu+  20   0  487592 233584 148628 R  92.8   2.9   0:37.40 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.0   0.0   0:03.46 mem_monitor.sh
+    604 prometh+  20   0 1613448  24000  15024 S   4.0   0.3   0:32.89 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:37.81 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:12.47 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:07.47 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.26 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.58 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.38 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.14 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.09 ksoftirqd/0
+   2217 root      20   0       0      0      0 I   0.2   0.0   0:00.05 kworker/1:2-events_power_efficient
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.24 kworker/u16:1-writeback
+   3132 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/2:1-events
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.13 top
+
+top - 15:18:53 up 31 min,  1 user,  load average: 2.24, 1.00, 0.55
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.7 us, 20.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  7.0 si,  0.0 st   %Cpu1  : 76.0 us, 23.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.7 us, 22.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.4 us, 22.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.1 free,    594.6 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  491116 240612 152116 R  98.8   3.0   0:42.90 simpleFoam
+   3363 minhclu+  20   0  492712 238288 148504 R  98.2   3.0   0:42.27 simpleFoam
+   3366 minhclu+  20   0  491828 237820 148628 R  97.2   3.0   0:42.28 simpleFoam
+   3364 minhclu+  20   0  491044 237396 148988 R  95.0   3.0   0:42.45 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.4   0.0   0:03.68 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:37.94 python3
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.28 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.60 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.26 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.16 kworker/u16:3-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.71 sshd-session
+   3182 root      20   0  879296   6460   5372 S   0.2   0.1   0:00.03 slurmstepd
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.14 top
+
+top - 15:18:58 up 31 min,  1 user,  load average: 2.46, 1.07, 0.57
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 69.5 us, 23.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 73.7 us, 26.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.7 us, 25.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.1 us, 26.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6728.0 free,    595.7 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7224.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  487396 233748 148988 R  96.6   2.9   0:47.31 simpleFoam
+   3365 minhclu+  20   0  487192 236688 152116 R  96.4   3.0   0:47.75 simpleFoam
+   3366 minhclu+  20   0  491828 237820 148628 R  95.6   3.0   0:47.09 simpleFoam
+   3363 minhclu+  20   0  488792 234368 148504 R  92.4   2.9   0:46.92 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.8   0.0   0:03.92 mem_monitor.sh
+    604 prometh+  20   0 1613448  23872  15024 S   3.8   0.3   0:33.08 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:38.06 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:12.56 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:07.51 systemd
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.19 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.30 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.62 kworker/u16:0-nfsiod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.40 kworker/u16:2-xprtiod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.10 ksoftirqd/0
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.27 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.15 top
+
+top - 15:19:03 up 31 min,  1 user,  load average: 2.59, 1.12, 0.59
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.5 us, 21.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 76.3 us, 23.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.9 us, 25.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.0 us, 24.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6728.2 free,    595.6 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7224.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  490120 236472 148988 R  99.2   3.0   0:52.29 simpleFoam
+   3365 minhclu+  20   0  488696 238192 152116 R  99.0   3.0   0:52.72 simpleFoam
+   3366 minhclu+  20   0  492116 238108 148628 R  96.8   3.0   0:51.95 simpleFoam
+   3363 minhclu+  20   0  493328 238904 148504 R  94.6   3.0   0:51.67 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.0   0.0   0:04.17 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:38.19 python3
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.30 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.32 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.42 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.63 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.20 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.16 top
+
+top - 15:19:08 up 32 min,  1 user,  load average: 2.70, 1.16, 0.61
+Tasks: 167 total,   6 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 69.1 us, 23.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 73.3 us, 26.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.1 us, 24.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.5 us, 25.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.8 free,    589.9 used,    588.5 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  487404 233756 148988 R  97.0   2.9   0:57.17 simpleFoam
+   3366 minhclu+  20   0  492672 238664 148628 R  96.0   3.0   0:56.78 simpleFoam
+   3365 minhclu+  20   0  487776 237272 152116 R  93.8   3.0   0:57.44 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  93.2   2.9   0:56.36 simpleFoam
+    604 prometh+  20   0 1613448  24020  15024 S   4.4   0.3   0:33.30 prometheus-node
+   3197 minhclu+  20   0    7692   3928   2908 R   4.4   0.0   0:04.39 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:38.32 python3
+    600 message+  20   0    8480   4680   3544 S   2.4   0.1   0:12.68 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:07.57 systemd
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.34 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.65 kworker/u16:0-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.11 ksoftirqd/0
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.46 NetworkManager
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.43 kworker/u16:2-writeback
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.31 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.21 kworker/u16:3-nfsiod
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.17 top
+
+top - 15:19:13 up 32 min,  1 user,  load average: 2.81, 1.21, 0.63
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.5 us, 23.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 76.0 us, 23.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.4 us, 23.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.9 us, 25.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6732.3 free,    591.4 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7228.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  487192 236688 152116 R  98.4   3.0   1:02.38 simpleFoam
+   3366 minhclu+  20   0  488804 234796 148628 R  98.4   2.9   1:01.72 simpleFoam
+   3363 minhclu+  20   0  487804 233380 148504 R  96.2   2.9   1:01.19 simpleFoam
+   3364 minhclu+  20   0  486580 232932 148988 R  95.2   2.9   1:01.95 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.2   0.0   0:04.60 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:38.45 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.37 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.46 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.24 kworker/u16:3-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.67 kworker/u16:0-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.72 sshd-session
+   3037 root      20   0       0      0      0 I   0.2   0.0   0:00.01 kworker/0:2-events_power_efficient
+   3327 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.05 slurmstepd
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.18 top
+
+top - 15:19:18 up 32 min,  1 user,  load average: 2.98, 1.27, 0.65
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.8 us, 22.9 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 77.5 us, 22.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.5 us, 25.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.4 us, 25.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6737.0 free,    586.7 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7233.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  492432 238424 148628 R  97.2   3.0   1:06.60 simpleFoam
+   3365 minhclu+  20   0  490216 239712 152116 R  97.0   3.0   1:07.25 simpleFoam
+   3364 minhclu+  20   0  490428 236780 148988 R  94.0   3.0   1:06.67 simpleFoam
+   3363 minhclu+  20   0  489096 234672 148504 R  93.6   2.9   1:05.89 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.8   0.0   0:04.84 mem_monitor.sh
+    604 prometh+  20   0 1613448  23996  15024 S   4.2   0.3   0:33.51 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:38.57 python3
+    600 message+  20   0    8480   4680   3544 S   2.0   0.1   0:12.78 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:07.61 systemd
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.49 kworker/u16:2-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.39 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.69 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.26 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.12 ksoftirqd/0
+   3159 root      20   0       0      0      0 I   0.2   0.0   0:00.01 kworker/1:1-events
+   3329 minhclu+  20   0   10152   5348   3328 R   0.2   0.1   0:00.19 top
+
+top - 15:19:23 up 32 min,  1 user,  load average: 3.06, 1.32, 0.67
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 69.7 us, 21.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  8.8 si,  0.0 st   %Cpu1  : 77.3 us, 22.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.1 us, 23.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6737.9 free,    585.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7233.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  492828 239180 148988 R  98.4   3.0   1:11.62 simpleFoam
+   3365 minhclu+  20   0  486888 236384 152116 R  97.8   3.0   1:12.17 simpleFoam
+   3363 minhclu+  20   0  487280 232856 148504 R  96.6   2.9   1:10.75 simpleFoam
+   3366 minhclu+  20   0  492124 238116 148628 R  94.0   3.0   1:11.33 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.4   0.0   0:05.11 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:38.71 python3
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.72 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.41 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.51 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.28 kworker/u16:3-rpciod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.32 kworker/u16:1-flush-0:43
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.20 top
+
+top - 15:19:28 up 32 min,  1 user,  load average: 3.14, 1.36, 0.69
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.3 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.0 si,  0.0 st   %Cpu1  : 75.1 us, 24.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.3 us, 25.3 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.2 us, 24.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6727.4 free,    596.3 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  491944 238296 148988 R  98.2   3.0   1:16.55 simpleFoam
+   3363 minhclu+  20   0  488188 233272 148504 R  96.0   2.9   1:15.57 simpleFoam
+   3366 minhclu+  20   0  490760 236752 148628 R  95.0   3.0   1:16.10 simpleFoam
+   3365 minhclu+  20   0  486888 236384 152116 R  94.4   3.0   1:16.91 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.6   0.0   0:05.34 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   3.0   0.1   0:38.86 python3
+    604 prometh+  20   0 1613448  24136  15024 S   2.8   0.3   0:33.65 prometheus-node
+    600 message+  20   0    8480   4680   3544 S   1.0   0.1   0:12.83 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.6   0.2   0:07.64 systemd
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.75 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.31 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.43 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.34 kworker/u16:1-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.13 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.73 sshd-session
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.21 top
+
+top - 15:19:33 up 32 min,  1 user,  load average: 3.21, 1.41, 0.71
+Tasks: 167 total,   6 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 68.8 us, 23.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.8 si,  0.0 st   %Cpu1  : 76.6 us, 23.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.2 us, 24.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.0 us, 25.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.9 free,    591.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  490120 236472 148988 R  98.8   3.0   1:21.52 simpleFoam
+   3365 minhclu+  20   0  489312 238808 152116 R  98.4   3.0   1:21.86 simpleFoam
+   3363 minhclu+  20   0  490916 236492 148504 R  98.2   3.0   1:20.51 simpleFoam
+   3366 minhclu+  20   0  490388 236380 148628 R  91.7   3.0   1:20.71 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 R   4.4   0.0   0:05.56 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:38.98 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.46 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.37 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.34 kworker/u16:3-rpciod
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.52 kworker/u16:2-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.22 top
+
+top - 15:19:38 up 32 min,  1 user,  load average: 3.35, 1.47, 0.73
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.3 us, 23.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.6 si,  0.0 st   %Cpu1  : 76.1 us, 23.5 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.8 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.8 us, 24.9 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.2 free,    593.5 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  491308 237300 148628 R  96.4   3.0   1:25.54 simpleFoam
+   3364 minhclu+  20   0  486800 233152 148988 R  95.6   2.9   1:26.31 simpleFoam
+   3363 minhclu+  20   0  489100 234676 148504 R  94.4   2.9   1:25.24 simpleFoam
+   3365 minhclu+  20   0  488660 238156 152116 R  94.2   3.0   1:26.58 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.0   0.0   0:05.81 mem_monitor.sh
+    604 prometh+  20   0 1613448  24124  15024 S   4.6   0.3   0:33.88 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.11 python3
+    600 message+  20   0    8480   4680   3544 S   2.4   0.1   0:12.95 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:07.70 systemd
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.48 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.54 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.39 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.36 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.14 ksoftirqd/0
+    598 avahi     20   0    5844   3356   3016 S   0.2   0.0   0:00.22 avahi-daemon
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.23 top
+
+top - 15:19:43 up 32 min,  1 user,  load average: 3.40, 1.51, 0.75
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.7 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.2 si,  0.0 st   %Cpu1  : 78.7 us, 21.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.1 us, 20.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.4 us, 22.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6722.0 free,    601.7 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7218.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  492712 238300 148504 R  99.0   3.0   1:30.21 simpleFoam
+   3364 minhclu+  20   0  493452 239804 148988 R  98.4   3.0   1:31.25 simpleFoam
+   3365 minhclu+  20   0  493860 242228 152116 R  95.6   3.0   1:31.38 simpleFoam
+   3366 minhclu+  20   0  494240 240244 148628 R  95.6   3.0   1:30.34 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.8   0.0   0:06.05 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.24 python3
+   2131 root      20   0       0      0      0 I   0.8   0.0   0:00.79 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.51 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.41 kworker/u16:1-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.74 sshd-session
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.37 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.24 top
+
+top - 15:19:48 up 32 min,  1 user,  load average: 3.45, 1.55, 0.77
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.9 us, 20.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 78.8 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.1 us, 22.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.0 us, 24.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.4 free,    590.2 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  489300 238796 152116 R  98.4   3.0   1:36.33 simpleFoam
+   3364 minhclu+  20   0  491032 237384 148988 R  95.8   3.0   1:36.07 simpleFoam
+   3363 minhclu+  20   0  489996 235572 148504 R  95.6   2.9   1:35.02 simpleFoam
+   3366 minhclu+  20   0  489108 235100 148628 R  91.7   2.9   1:34.95 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   5.0   0.0   0:06.30 mem_monitor.sh
+    604 prometh+  20   0 1613448  24040  15024 S   3.8   0.3   0:34.07 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.37 python3
+    600 message+  20   0    8480   4680   3544 S   2.0   0.1   0:13.05 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:07.75 systemd
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.40 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.53 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.81 kworker/u16:0-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.15 ksoftirqd/0
+    177 root      20   0       0      0      0 S   0.2   0.0   0:00.02 jbd2/mmcblk0p2-8
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.55 kworker/u16:2-nfsiod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.42 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.25 top
+
+top - 15:19:53 up 32 min,  1 user,  load average: 3.50, 1.59, 0.78
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.1 us, 21.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  8.0 si,  0.0 st   %Cpu1  : 76.7 us, 23.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.6 us, 23.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.4 free,    594.3 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488100 237596 152116 R  98.6   3.0   1:41.30 simpleFoam
+   3363 minhclu+  20   0  493624 239200 148504 R  98.4   3.0   1:39.98 simpleFoam
+   3364 minhclu+  20   0  487712 234064 148988 R  98.0   2.9   1:41.01 simpleFoam
+   3366 minhclu+  20   0  487280 233272 148628 R  92.1   2.9   1:39.59 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.6   0.0   0:06.53 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.50 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.56 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.58 kworker/u16:2-nfsiod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.43 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.27 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.16 ksoftirqd/0
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.82 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.43 kworker/u16:1-rpciod
+   3159 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/1:1-events_freezable
+   3311 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.07 slurmstepd
+
+top - 15:19:58 up 32 min,  1 user,  load average: 3.62, 1.65, 0.81
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.3 us, 23.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 79.0 us, 21.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.7 us, 22.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.3 us, 24.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.5 free,    593.1 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  492716 237672 148504 R  97.4   3.0   1:44.87 simpleFoam
+   3366 minhclu+  20   0  491824 237816 148628 R  96.6   3.0   1:44.44 simpleFoam
+   3364 minhclu+  20   0  492836 239188 148988 R  95.2   3.0   1:45.79 simpleFoam
+   3365 minhclu+  20   0  492644 242140 152116 R  94.8   3.0   1:46.06 simpleFoam
+   3197 minhclu+  20   0    7692   3928   2908 S   4.6   0.0   0:06.76 mem_monitor.sh
+    604 prometh+  20   0 1613448  24088  15024 S   3.2   0.3   0:34.23 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.63 python3
+    600 message+  20   0    8480   4680   3544 S   1.0   0.1   0:13.10 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.6   0.2   0:07.78 systemd
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.58 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.84 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.60 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.45 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.28 top
+
+top - 15:20:03 up 32 min,  1 user,  load average: 3.65, 1.69, 0.82
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.4 us, 20.2 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  7.0 si,  0.0 st   %Cpu1  : 77.7 us, 21.9 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.0 us, 23.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.0 us, 21.6 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.9 free,    591.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  493436 239788 148988 R  98.4   3.0   1:50.73 simpleFoam
+   3365 minhclu+  20   0  488092 237588 152116 R  98.4   3.0   1:51.00 simpleFoam
+   3366 minhclu+  20   0  488200 234192 148628 R  96.6   2.9   1:49.29 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  93.6   2.9   1:49.57 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.4   0.0   0:07.03 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:39.76 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.61 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.63 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.46 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.47 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.17 ksoftirqd/0
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.47 NetworkManager
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.75 sshd-session
+   2185 root      20   0       0      0      0 I   0.2   0.0   0:00.08 kworker/0:1-events_power_efficient
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.29 top
+
+top - 15:20:08 up 33 min,  1 user,  load average: 3.68, 1.73, 0.84
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.1 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 76.8 us, 23.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.8 us, 24.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.4 us, 25.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.5 free,    593.1 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488048 237544 152116 R  97.4   3.0   1:55.90 simpleFoam
+   3363 minhclu+  20   0  494536 240112 148504 R  96.0   3.0   1:54.40 simpleFoam
+   3366 minhclu+  20   0  493636 239628 148628 R  93.8   3.0   1:54.01 simpleFoam
+   3364 minhclu+  20   0  492828 239180 148988 R  91.7   3.0   1:55.34 simpleFoam
+    604 prometh+  20   0 1613448  24104  15024 S   4.8   0.3   0:34.47 prometheus-node
+   3197 minhclu+  20   0    7692   3940   2908 S   4.4   0.0   0:07.25 mem_monitor.sh
+    600 message+  20   0    8480   4680   3544 S   2.6   0.1   0:13.23 dbus-daemon
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:39.88 python3
+      1 root      20   0   25100  14460  10420 S   1.4   0.2   0:07.85 systemd
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.50 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.63 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.65 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.47 kworker/u16:1-writeback
+
+top - 15:20:13 up 33 min,  1 user,  load average: 3.70, 1.77, 0.86
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.9 us, 18.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.0 si,  0.0 st   %Cpu1  : 78.1 us, 21.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.4 us, 21.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.9 us, 21.7 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.9 free,    589.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  494228 239804 148504 R  98.6   3.0   1:59.34 simpleFoam
+   3365 minhclu+  20   0  488408 237904 152116 R  98.6   3.0   2:00.84 simpleFoam
+   3364 minhclu+  20   0  487396 233748 148988 R  95.4   2.9   2:00.12 simpleFoam
+   3366 minhclu+  20   0  492432 238424 148628 R  95.4   3.0   1:58.79 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:07.48 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:40.02 python3
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:00.51 kworker/u16:1-rpciod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.68 kworker/u16:2-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.65 rcu_preempt
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.31 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.18 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.76 sshd-session
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.85 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.51 kworker/u16:3-rpciod
+   3151 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/3:1-events_power_efficient
+
+top - 15:20:18 up 33 min,  1 user,  load average: 3.89, 1.84, 0.89
+Tasks: 167 total,   6 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.1 us, 20.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.6 si,  0.0 st   %Cpu1  : 78.3 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.1 us, 25.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.4 us, 25.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.8 free,    593.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  492028 241524 152116 R  97.0   3.0   2:05.71 simpleFoam
+   3364 minhclu+  20   0  489212 235564 148988 R  96.4   2.9   2:04.96 simpleFoam
+   3366 minhclu+  20   0  490008 236000 148628 R  95.8   2.9   2:03.60 simpleFoam
+   3363 minhclu+  20   0  491816 237392 148504 R  92.4   3.0   2:03.98 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   4.8   0.0   0:07.72 mem_monitor.sh
+    604 prometh+  20   0 1613448  24124  15024 S   4.4   0.3   0:34.69 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:40.14 python3
+    600 message+  20   0    8480   4680   3544 S   2.0   0.1   0:13.33 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:07.90 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.68 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.71 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.87 kworker/u16:0-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.19 ksoftirqd/0
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.52 kworker/u16:3-rpciod
+
+top - 15:20:23 up 33 min,  1 user,  load average: 3.89, 1.87, 0.90
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.1 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 78.1 us, 21.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.5 us, 23.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.0 us, 24.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6732.9 free,    590.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  489912 239408 152116 R  98.6   3.0   2:10.67 simpleFoam
+   3363 minhclu+  20   0  490908 236484 148504 R  98.4   3.0   2:08.93 simpleFoam
+   3366 minhclu+  20   0  489708 235700 148628 R  95.6   2.9   2:08.41 simpleFoam
+   3364 minhclu+  20   0  492556 238908 148988 R  95.2   3.0   2:09.75 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.4   0.0   0:07.94 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:40.27 python3
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:00.75 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.90 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.70 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.54 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.33 top
+
+top - 15:20:28 up 33 min,  1 user,  load average: 3.90, 1.91, 0.92
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.4 us, 21.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 77.8 us, 22.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.3 us, 22.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.1 us, 24.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6732.9 free,    590.8 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  487096 233448 148988 R  97.6   2.9   2:14.67 simpleFoam
+   3365 minhclu+  20   0  487196 236692 152116 R  96.2   3.0   2:15.52 simpleFoam
+   3363 minhclu+  20   0  487580 233156 148504 R  94.8   2.9   2:13.71 simpleFoam
+   3366 minhclu+  20   0  487892 233884 148628 R  89.9   2.9   2:12.94 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:08.19 mem_monitor.sh
+    604 prometh+  20   0 1613448  23880  15024 S   4.8   0.3   0:34.93 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:40.40 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:13.44 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:07.95 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.73 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.57 kworker/u16:3-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.53 kworker/u16:1-writeback
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.20 ksoftirqd/0
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.91 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:00.76 kworker/u16:2-rpciod
+   2217 root      20   0       0      0      0 I   0.2   0.0   0:00.06 kworker/1:2-events
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.34 top
+
+top - 15:20:33 up 33 min,  1 user,  load average: 3.91, 1.94, 0.94
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.6 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.2 si,  0.0 st   %Cpu1  : 78.5 us, 21.1 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.0 us, 20.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.2 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.8 free,    593.9 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  486800 233152 148988 R  98.8   2.9   2:19.62 simpleFoam
+   3366 minhclu+  20   0  493260 239252 148628 R  97.2   3.0   2:17.81 simpleFoam
+   3365 minhclu+  20   0  486888 236384 152116 R  96.8   3.0   2:20.37 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  94.6   2.9   2:18.45 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:08.45 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:40.53 python3
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:00.57 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.75 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.93 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.59 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.21 ksoftirqd/0
+    837 root      20   0   21452  10444   8748 S   0.2   0.1   0:00.06 sshd-session
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.77 sshd-session
+
+top - 15:20:38 up 33 min,  1 user,  load average: 3.92, 1.98, 0.95
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.4 us, 20.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 76.9 us, 22.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.8 us, 23.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.6 us, 24.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.5 free,    592.2 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  492248 238600 148988 R  97.4   3.0   2:24.51 simpleFoam
+   3366 minhclu+  20   0  489640 235632 148628 R  97.0   2.9   2:22.68 simpleFoam
+   3363 minhclu+  20   0  492420 237996 148504 R  96.0   3.0   2:23.27 simpleFoam
+   3365 minhclu+  20   0  492024 241520 152116 R  92.8   3.0   2:25.03 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:08.71 mem_monitor.sh
+    604 prometh+  20   0 1613448  23988  15024 S   3.2   0.3   0:35.09 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:40.67 python3
+    600 message+  20   0    8480   4680   3544 S   1.2   0.1   0:13.50 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.6   0.2   0:07.98 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.78 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.78 kworker/u16:2-nfsiod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.59 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.61 kworker/u16:3-rpciod
+     45 root      20   0       0      0      0 S   0.2   0.0   0:00.08 kcompactd0
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:00.94 kworker/u16:0-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.35 top
+
+top - 15:20:43 up 33 min,  1 user,  load average: 3.93, 2.01, 0.97
+Tasks: 168 total,   5 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.9 us, 21.3 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  7.4 si,  0.0 st   %Cpu1  : 80.2 us, 19.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.3 us, 20.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.7 us, 23.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.8 free,    591.9 used,    588.6 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  489616 239112 152116 R  98.6   3.0   2:29.99 simpleFoam
+   3366 minhclu+  20   0  491216 237208 148628 R  98.0   3.0   2:27.61 simpleFoam
+   3363 minhclu+  20   0  490084 234260 148620 R  96.2   2.9   2:28.11 simpleFoam
+   3364 minhclu+  20   0  488620 234972 148988 R  94.2   2.9   2:29.25 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:08.96 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   3.0   0.1   0:40.82 python3
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.81 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.64 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.80 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:00.96 kworker/u16:0-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.37 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.22 ksoftirqd/0
+   3311 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.08 slurmstepd
+
+top - 15:20:48 up 33 min,  1 user,  load average: 4.01, 2.06, 0.99
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 69.1 us, 23.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 76.9 us, 22.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 74.5 us, 25.1 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.9 us, 26.1 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.3 free,    594.3 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  490232 239728 152116 R  97.6   3.0   2:34.89 simpleFoam
+   3364 minhclu+  20   0  492544 238896 148988 R  95.6   3.0   2:34.05 simpleFoam
+   3366 minhclu+  20   0  490096 236088 148628 R  93.8   2.9   2:32.32 simpleFoam
+   3363 minhclu+  20   0  491816 237392 148504 R  92.0   3.0   2:32.73 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:09.21 mem_monitor.sh
+    604 prometh+  20   0 1613448  24328  15088 S   4.2   0.3   0:35.30 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:40.95 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:13.61 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.03 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.83 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:00.99 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.84 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.66 kworker/u16:3-rpciod
+   3182 root      20   0  879296   6460   5372 S   0.4   0.1   0:00.05 slurmstepd
+     27 root      20   0       0      0      0 S   0.2   0.0   0:00.01 ksoftirqd/2
+   3037 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/0:2-events_freezable_pwr_efficient
+   3132 root      20   0       0      0      0 I   0.2   0.0   0:00.03 kworker/2:1-events_power_efficient
+   3327 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.06 slurmstepd
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.38 top
+
+top - 15:20:53 up 33 min,  1 user,  load average: 4.09, 2.11, 1.01
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.1 us, 21.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 78.8 us, 21.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.8 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.0 us, 21.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.1 free,    594.5 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  492656 242152 152116 R  98.6   3.0   2:39.84 simpleFoam
+   3366 minhclu+  20   0  493724 239716 148628 R  97.8   3.0   2:37.23 simpleFoam
+   3363 minhclu+  20   0  489096 234672 148504 R  96.6   2.9   2:37.58 simpleFoam
+   3364 minhclu+  20   0  488308 234660 148988 R  94.0   2.9   2:38.77 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:09.46 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:41.09 python3
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.02 kworker/u16:0-nfsiod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.87 kworker/u16:2-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.85 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.68 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.23 ksoftirqd/0
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.48 NetworkManager
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.78 sshd-session
+
+top - 15:20:58 up 33 min,  1 user,  load average: 4.16, 2.16, 1.03
+Tasks: 166 total,   6 running, 160 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.8 us, 22.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 74.3 us, 25.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.6 us, 23.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 73.1 us, 26.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6726.3 free,    597.3 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7222.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  491212 237216 148628 R  97.6   3.0   2:42.13 simpleFoam
+   3365 minhclu+  20   0  487796 237292 152116 R  97.0   3.0   2:44.71 simpleFoam
+   3364 minhclu+  20   0  489212 235564 148988 R  93.8   2.9   2:43.48 simpleFoam
+   3363 minhclu+  20   0  487868 233444 148504 R  92.4   2.9   2:42.22 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   5.2   0.0   0:09.72 mem_monitor.sh
+    604 prometh+  20   0 1613448  24080  15088 S   3.8   0.3   0:35.49 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:41.23 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:13.70 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.08 systemd
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:00.63 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.88 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.04 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.89 kworker/u16:2-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.40 top
+   2217 root      20   0       0      0      0 I   0.2   0.0   0:00.07 kworker/1:2-events
+
+top - 15:21:03 up 33 min,  1 user,  load average: 4.15, 2.19, 1.05
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.2 us, 21.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.8 si,  0.0 st   %Cpu1  : 79.1 us, 20.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.2 si,  0.0 st 
+%Cpu2  : 77.5 us, 22.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.2 us, 23.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6727.3 free,    596.3 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488100 237596 152116 R  98.0   3.0   2:49.63 simpleFoam
+   3364 minhclu+  20   0  491628 237980 148988 R  97.8   3.0   2:48.39 simpleFoam
+   3366 minhclu+  20   0  488200 234192 148628 R  96.4   2.9   2:46.97 simpleFoam
+   3363 minhclu+  20   0  488792 234368 148504 R  95.6   2.9   2:47.02 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:09.97 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:41.37 python3
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:00.93 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.71 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.90 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.06 kworker/u16:0-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.24 ksoftirqd/0
+     46 root      20   0       0      0      0 S   0.2   0.0   0:00.08 kcompactd1
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.41 top
+
+top - 15:21:08 up 34 min,  1 user,  load average: 4.14, 2.22, 1.07
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.3 us, 23.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 78.0 us, 21.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.0 us, 24.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.6 us, 24.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6727.6 free,    596.0 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  488604 234956 148988 R  98.0   2.9   2:53.31 simpleFoam
+   3365 minhclu+  20   0  491432 240928 152116 R  95.6   3.0   2:54.43 simpleFoam
+   3363 minhclu+  20   0  487580 233156 148504 R  93.4   2.9   2:51.71 simpleFoam
+   3366 minhclu+  20   0  492432 238424 148628 R  92.0   3.0   2:51.59 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:10.22 mem_monitor.sh
+    604 prometh+  20   0 1613448  24316  15088 S   4.8   0.3   0:35.73 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:41.50 python3
+    600 message+  20   0    8480   4680   3544 S   2.4   0.1   0:13.82 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.13 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.93 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:00.96 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.74 kworker/u16:3-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.08 kworker/u16:0-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.25 ksoftirqd/0
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.42 top
+
+top - 15:21:13 up 34 min,  1 user,  load average: 4.13, 2.25, 1.08
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.3 us, 18.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.0 si,  0.0 st   %Cpu1  : 77.3 us, 22.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.9 us, 23.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.6 us, 22.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6725.8 free,    597.8 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7221.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  487856 233432 148504 R  98.4   2.9   2:56.66 simpleFoam
+   3364 minhclu+  20   0  488916 235268 148988 R  98.4   2.9   2:58.26 simpleFoam
+   3365 minhclu+  20   0  493240 242736 152116 R  96.2   3.0   2:59.27 simpleFoam
+   3366 minhclu+  20   0  492432 238436 148628 R  93.0   3.0   2:56.27 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.8   0.0   0:10.51 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   3.0   0.1   0:41.65 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:01.96 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.11 kworker/u16:0-nfsiod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.77 kworker/u16:3-xprtiod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:00.98 kworker/u16:2-rpciod
+    888 root      20   0  815224   7956   6180 S   0.2   0.1   0:00.18 slurmd
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.43 top
+
+top - 15:21:18 up 34 min,  1 user,  load average: 4.12, 2.28, 1.10
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.2 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.6 si,  0.0 st   %Cpu1  : 76.8 us, 22.8 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.7 us, 22.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.2 us, 24.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6724.7 free,    598.9 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  490516 240012 152116 R  95.0   3.0   3:04.05 simpleFoam
+   3363 minhclu+  20   0  493624 239200 148504 R  94.6   3.0   3:01.42 simpleFoam
+   3364 minhclu+  20   0  491940 238292 148988 R  94.6   3.0   3:03.02 simpleFoam
+   3366 minhclu+  20   0  490920 236912 148628 R  94.0   3.0   3:01.00 simpleFoam
+    604 prometh+  20   0 1613448  24080  15088 S   5.0   0.3   0:35.98 prometheus-node
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:10.75 mem_monitor.sh
+    600 message+  20   0    8480   4680   3544 S   2.6   0.1   0:13.95 dbus-daemon
+    602 root      20   0   18512  11232   6656 S   2.4   0.1   0:41.77 python3
+      1 root      20   0   25100  14460  10420 S   1.4   0.2   0:08.20 systemd
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.66 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.80 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:01.98 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.00 kworker/u16:2-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.26 ksoftirqd/0
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:01.12 kworker/u16:0-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.44 top
+
+top - 15:21:23 up 34 min,  1 user,  load average: 4.27, 2.34, 1.13
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.5 us, 20.7 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  7.4 si,  0.0 st   %Cpu1  : 77.4 us, 22.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.9 us, 20.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.8 us, 23.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.2 free,    592.3 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  493136 239488 148988 R  98.6   3.0   3:07.97 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  97.0   2.9   3:06.29 simpleFoam
+   3365 minhclu+  20   0  490416 239912 152116 R  95.2   3.0   3:08.83 simpleFoam
+   3366 minhclu+  20   0  490020 236012 148628 R  95.0   2.9   3:05.77 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   6.0   0.0   0:11.05 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:41.90 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.01 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.15 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.83 kworker/u16:3-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.02 kworker/u16:2-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.27 ksoftirqd/0
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.67 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.45 top
+
+top - 15:21:29 up 34 min,  1 user,  load average: 4.25, 2.37, 1.14
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.6 us, 22.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 75.6 us, 24.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.0 us, 24.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.1 us, 25.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6726.4 free,    597.2 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7222.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  490908 236484 148504 R  95.8   3.0   3:11.11 simpleFoam
+   3365 minhclu+  20   0  491120 240616 152116 R  95.6   3.0   3:13.64 simpleFoam
+   3364 minhclu+  20   0  489816 236168 148988 R  94.8   2.9   3:12.74 simpleFoam
+   3366 minhclu+  20   0  493288 239280 148628 R  94.4   3.0   3:10.52 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:11.31 mem_monitor.sh
+    604 prometh+  20   0 1613448  24164  15088 S   3.8   0.3   0:36.17 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:42.04 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:14.04 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:08.24 systemd
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:00.71 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.04 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.86 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.28 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.79 sshd-session
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:01.16 kworker/u16:0-rpciod
+   3311 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.09 slurmstepd
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.46 top
+
+top - 15:21:34 up 34 min,  1 user,  load average: 4.39, 2.43, 1.17
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.0 us, 21.4 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 76.2 us, 23.4 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.2 us, 20.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 79.2 us, 20.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.3 free,    594.2 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  492252 238604 148988 R  98.2   3.0   3:17.67 simpleFoam
+   3363 minhclu+  20   0  493020 238596 148504 R  97.8   3.0   3:16.02 simpleFoam
+   3365 minhclu+  20   0  489312 238808 152116 R  97.0   3.0   3:18.51 simpleFoam
+   3366 minhclu+  20   0  490612 236604 148628 R  93.8   3.0   3:15.23 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:11.55 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:42.18 python3
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.05 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.74 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.06 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.18 kworker/u16:0-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.80 sshd-session
+   2217 root      20   0       0      0      0 I   0.2   0.0   0:00.08 kworker/1:2-mm_percpu_wq
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.47 top
+
+top - 15:21:39 up 34 min,  1 user,  load average: 4.44, 2.47, 1.19
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.3 us, 22.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.8 si,  0.0 st   %Cpu1  : 77.4 us, 22.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.1 us, 21.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.7 us, 25.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6734.3 free,    589.2 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7230.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  488916 235268 148988 R  98.6   2.9   3:22.62 simpleFoam
+   3365 minhclu+  20   0  489304 238800 152116 R  96.2   3.0   3:23.34 simpleFoam
+   3366 minhclu+  20   0  491828 237820 148628 R  94.4   3.0   3:19.97 simpleFoam
+   3363 minhclu+  20   0  492736 238312 148504 R  93.0   3.0   3:20.69 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:11.79 mem_monitor.sh
+    604 prometh+  20   0 1613448  24308  15088 S   3.6   0.3   0:36.35 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:42.32 python3
+    600 message+  20   0    8480   4680   3544 S   1.6   0.1   0:14.12 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:08.28 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.09 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.77 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.20 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.88 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.29 ksoftirqd/0
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.49 NetworkManager
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:01.06 kworker/u16:2-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.48 top
+
+top - 15:21:44 up 34 min,  1 user,  load average: 4.40, 2.50, 1.20
+Tasks: 166 total,   6 running, 160 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.6 us, 23.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.2 si,  0.0 st   %Cpu1  : 77.7 us, 22.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 80.4 us, 19.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.1 us, 22.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.0 free,    590.5 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  492540 238892 148988 R  98.0   3.0   3:27.55 simpleFoam
+   3366 minhclu+  20   0  489100 235092 148628 R  96.6   2.9   3:24.83 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  96.0   2.9   3:25.52 simpleFoam
+   3365 minhclu+  20   0  489504 239000 152116 R  95.4   3.0   3:28.14 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   5.0   0.0   0:12.04 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:42.46 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.12 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.80 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.22 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.08 kworker/u16:2-writeback
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.50 top
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:00.89 kworker/u16:3-rpciod
+
+top - 15:21:49 up 34 min,  1 user,  load average: 4.45, 2.54, 1.22
+Tasks: 167 total,   6 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.9 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.2 us, 20.4 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.8 us, 24.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6728.8 free,    594.7 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  491836 237828 148628 R  98.0   3.0   3:29.75 simpleFoam
+   3363 minhclu+  20   0  490600 236176 148504 R  95.2   2.9   3:30.30 simpleFoam
+   3364 minhclu+  20   0  490428 236780 148988 R  94.6   3.0   3:32.30 simpleFoam
+   3365 minhclu+  20   0  487788 237284 152116 R  90.8   3.0   3:32.70 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:12.30 mem_monitor.sh
+    604 prometh+  20   0 1613448  24288  15088 S   4.8   0.3   0:36.59 prometheus-node
+    602 root      20   0   18512  11232   6656 R   2.8   0.1   0:42.60 python3
+    600 message+  20   0    8480   4680   3544 S   2.0   0.1   0:14.22 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.33 systemd
+   2131 root      20   0       0      0      0 I   0.8   0.0   0:01.26 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.11 kworker/u16:2-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.14 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:00.91 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.30 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.81 sshd-session
+
+top - 15:21:54 up 34 min,  1 user,  load average: 4.41, 2.56, 1.24
+Tasks: 166 total,   5 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.2 us, 20.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 78.1 us, 21.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.3 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.4 us, 21.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.0 free,    592.6 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7227.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  487796 237292 152116 R  98.2   3.0   3:37.63 simpleFoam
+   3364 minhclu+  20   0  485892 232244 148988 R  98.0   2.9   3:37.22 simpleFoam
+   3363 minhclu+  20   0  493648 239224 148504 R  97.2   3.0   3:35.18 simpleFoam
+   3366 minhclu+  20   0  493656 239648 148628 R  93.4   3.0   3:34.44 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.8   0.0   0:12.59 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:42.73 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.17 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:00.94 kworker/u16:3-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.28 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.13 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.82 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.51 top
+
+top - 15:21:59 up 34 min,  1 user,  load average: 4.38, 2.59, 1.25
+Tasks: 166 total,   5 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.1 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 78.6 us, 21.0 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.1 us, 21.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.9 us, 23.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.5 free,    593.1 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  487188 236684 152116 R  96.2   3.0   3:42.47 simpleFoam
+   3364 minhclu+  20   0  487396 233748 148988 R  96.0   2.9   3:42.05 simpleFoam
+   3366 minhclu+  20   0  492124 238116 148628 R  93.4   3.0   3:39.14 simpleFoam
+   3363 minhclu+  20   0  487580 233156 148504 R  91.8   2.9   3:39.80 simpleFoam
+    604 prometh+  20   0 1613448  24100  15088 S   5.6   0.3   0:36.87 prometheus-node
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:12.82 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:42.87 python3
+    600 message+  20   0    8480   4680   3544 S   2.6   0.1   0:14.35 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.4   0.2   0:08.40 systemd
+   3118 root      20   0       0      0      0 I   1.0   0.0   0:00.99 kworker/u16:3-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.20 rcu_preempt
+    598 avahi     20   0    5844   3356   3016 S   0.4   0.0   0:00.24 avahi-daemon
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.30 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.15 kworker/u16:2-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.53 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.31 ksoftirqd/0
+
+top - 15:22:04 up 34 min,  1 user,  load average: 4.35, 2.61, 1.27
+Tasks: 166 total,   5 running, 161 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.1 us, 21.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  7.0 si,  0.0 st   %Cpu1  : 76.7 us, 23.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.7 us, 24.1 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.9 us, 22.7 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.7 free,    593.9 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488080 237576 152116 R  98.6   3.0   3:47.43 simpleFoam
+   3364 minhclu+  20   0  487992 234344 148988 R  98.2   2.9   3:46.99 simpleFoam
+   3363 minhclu+  20   0  493624 239200 148504 R  96.4   3.0   3:44.65 simpleFoam
+   3366 minhclu+  20   0  487292 233284 148628 R  92.6   2.9   3:43.80 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.6   0.0   0:13.10 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:43.01 python3
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:01.19 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.33 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.22 rcu_preempt
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.55 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.32 ksoftirqd/0
+   2217 root      20   0       0      0      0 I   0.2   0.0   0:00.09 kworker/1:2-mm_percpu_wq
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:01.00 kworker/u16:3-rpciod
+   3839 minhclu+  20   0    2316   1320   1224 S   0.2   0.0   0:00.01 sleep
+
+top - 15:22:09 up 35 min,  1 user,  load average: 4.32, 2.63, 1.28
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.4 us, 23.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.4 si,  0.0 st   %Cpu1  : 76.5 us, 23.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.3 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6734.2 free,    589.4 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7230.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  488312 234664 148988 R  97.4   2.9   3:51.88 simpleFoam
+   3365 minhclu+  20   0  488092 237588 152116 R  96.8   3.0   3:52.29 simpleFoam
+   3363 minhclu+  20   0  493316 238892 148504 R  94.4   3.0   3:49.39 simpleFoam
+   3366 minhclu+  20   0  488200 234192 148628 R  91.6   2.9   3:48.40 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.4   0.0   0:13.37 mem_monitor.sh
+    604 prometh+  20   0 1613448  24056  15088 S   3.8   0.3   0:37.06 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:43.14 python3
+    600 message+  20   0    8480   4680   3544 S   1.6   0.1   0:14.43 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.6   0.2   0:08.43 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.25 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.85 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.35 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.21 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.02 kworker/u16:3-rpciod
+
+top - 15:22:14 up 35 min,  1 user,  load average: 4.30, 2.66, 1.30
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 76.2 us, 18.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  5.0 si,  0.0 st   %Cpu1  : 78.3 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.1 us, 22.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.6 us, 22.8 sy,  0.0 ni,  0.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.7 free,    593.8 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  488492 234068 148504 R  98.6   2.9   3:54.34 simpleFoam
+   3364 minhclu+  20   0  487096 233448 148988 R  98.6   2.9   3:56.83 simpleFoam
+   3366 minhclu+  20   0  491828 237820 148628 R  96.2   3.0   3:53.23 simpleFoam
+   3365 minhclu+  20   0  487184 236680 152116 R  93.4   3.0   3:56.98 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:13.63 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:43.27 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.28 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.24 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.37 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.04 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.33 ksoftirqd/0
+     22 root      20   0       0      0      0 S   0.2   0.0   0:00.01 ksoftirqd/1
+   3151 root      20   0       0      0      0 I   0.2   0.0   0:00.03 kworker/3:1-mm_percpu_wq
+
+top - 15:22:19 up 35 min,  1 user,  load average: 4.27, 2.68, 1.31
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.5 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 78.2 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.2 us, 23.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.6 us, 24.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.1 free,    590.4 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7229.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  492908 238900 148628 R  97.4   3.0   3:58.12 simpleFoam
+   3364 minhclu+  20   0  486796 233148 148988 R  95.4   2.9   4:01.62 simpleFoam
+   3363 minhclu+  20   0  488184 233760 148504 R  94.6   2.9   3:59.09 simpleFoam
+   3365 minhclu+  20   0  492324 241832 152116 R  93.6   3.0   4:01.68 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:13.88 mem_monitor.sh
+    604 prometh+  20   0 1613448  23948  15088 S   4.0   0.3   0:37.26 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:43.41 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:14.52 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:08.47 systemd
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:01.28 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.88 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.30 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.39 kworker/u16:0-writeback
+    666 root      20   0  341956  19372  16352 S   0.2   0.2   0:00.50 NetworkManager
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.82 sshd-session
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.56 top
+
+top - 15:22:24 up 35 min,  1 user,  load average: 4.33, 2.72, 1.33
+Tasks: 167 total,   4 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 70.5 us, 23.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 78.8 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.9 us, 22.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.0 us, 21.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6729.7 free,    593.8 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7225.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  492620 242116 152116 R  98.6   3.0   4:06.63 simpleFoam
+   3363 minhclu+  20   0  490008 235584 148504 R  98.4   2.9   4:04.03 simpleFoam
+   3366 minhclu+  20   0  492604 238596 148628 D  98.4   3.0   4:03.06 simpleFoam
+   3364 minhclu+  20   0  492240 238592 148988 R  92.4   3.0   4:06.26 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:14.12 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:43.55 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.33 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.31 kworker/u16:2-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.41 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.90 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.06 kworker/u16:3-writeback
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.58 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.34 ksoftirqd/0
+   3327 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.07 slurmstepd
+
+top - 15:22:29 up 35 min,  1 user,  load average: 4.30, 2.74, 1.35
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.9 us, 20.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 78.2 us, 21.4 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.7 us, 19.9 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.4 us, 21.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6726.4 free,    597.2 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7222.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  492208 238200 148628 R  98.0   3.0   4:07.99 simpleFoam
+   3365 minhclu+  20   0  492028 241524 152116 R  96.6   3.0   4:11.49 simpleFoam
+   3363 minhclu+  20   0  490600 236176 148504 R  94.6   2.9   4:08.79 simpleFoam
+   3364 minhclu+  20   0  493160 239512 148988 R  92.6   3.0   4:10.92 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:14.36 mem_monitor.sh
+    604 prometh+  20   0 1613448  24048  15088 S   3.0   0.3   0:37.41 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:43.68 python3
+    600 message+  20   0    8480   4680   3544 S   1.2   0.1   0:14.58 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.8   0.2   0:08.51 systemd
+   2132 root      20   0       0      0      0 I   0.8   0.0   0:01.35 kworker/u16:2-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.36 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.43 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.08 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.35 ksoftirqd/0
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:00.91 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.59 top
+
+top - 15:22:34 up 35 min,  1 user,  load average: 4.36, 2.78, 1.37
+Tasks: 166 total,   6 running, 160 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.9 us, 21.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 78.6 us, 21.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 80.0 us, 19.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.2 us, 23.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.1 free,    593.4 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  492124 238116 148628 R  98.8   3.0   4:12.96 simpleFoam
+   3365 minhclu+  20   0  489908 239404 152116 R  97.8   3.0   4:16.41 simpleFoam
+   3364 minhclu+  20   0  493136 239488 148988 R  97.0   3.0   4:15.80 simpleFoam
+   3363 minhclu+  20   0  491212 236788 148504 R  93.6   3.0   4:13.50 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   5.0   0.0   0:14.61 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:43.81 python3
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.46 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.94 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.38 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.37 kworker/u16:2-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.83 sshd-session
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.60 top
+
+top - 15:22:39 up 35 min,  1 user,  load average: 4.33, 2.80, 1.38
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.8 us, 21.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.8 si,  0.0 st   %Cpu1  : 78.3 us, 21.3 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.5 us, 23.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.5 us, 21.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6733.8 free,    589.7 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7230.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  488300 234452 148988 R  97.8   2.9   4:20.72 simpleFoam
+   3366 minhclu+  20   0  491840 237832 148628 R  96.2   3.0   4:17.80 simpleFoam
+   3365 minhclu+  20   0  492628 242136 152116 R  94.4   3.0   4:21.16 simpleFoam
+   3363 minhclu+  20   0  491504 237080 148504 R  89.9   3.0   4:18.02 simpleFoam
+    604 prometh+  20   0 1613448  24276  15088 S   5.2   0.3   0:37.67 prometheus-node
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:14.87 mem_monitor.sh
+    600 message+  20   0    8480   4680   3544 S   3.0   0.1   0:14.73 dbus-daemon
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:43.94 python3
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:08.57 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.41 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.11 kworker/u16:3-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.48 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:00.96 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.62 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.36 ksoftirqd/0
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:01.38 kworker/u16:2-rpciod
+   3842 root      20   0       0      0      0 I   0.2   0.0   0:00.01 kworker/1:3-thermal_events
+
+top - 15:22:44 up 35 min,  1 user,  load average: 4.30, 2.82, 1.40
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.9 us, 18.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.0 si,  0.0 st   %Cpu1  : 77.9 us, 21.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.0 us, 22.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.0 free,    593.5 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  540812 238116 148628 R  98.4   3.0   4:22.75 simpleFoam
+   3364 minhclu+  20   0  487580 233272 149112 R  98.0   2.9   4:25.65 simpleFoam
+   3363 minhclu+  20   0  488184 233760 148504 R  96.4   2.9   4:22.87 simpleFoam
+   3365 minhclu+  20   0  487488 236984 152116 R  92.8   3.0   4:25.83 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.8   0.0   0:15.16 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:44.08 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.44 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.51 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.41 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.14 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.37 ksoftirqd/0
+     45 root      20   0       0      0      0 S   0.2   0.0   0:00.09 kcompactd0
+   3132 root      20   0       0      0      0 I   0.2   0.0   0:00.04 kworker/2:1-mm_percpu_wq
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.63 top
+
+top - 15:22:49 up 35 min,  1 user,  load average: 4.36, 2.85, 1.42
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.0 us, 21.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 78.0 us, 21.6 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.2 us, 23.4 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.9 us, 25.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6727.2 free,    596.4 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  487692 234044 148988 R  97.0   2.9   4:30.52 simpleFoam
+   3363 minhclu+  20   0  488184 233760 148504 R  96.4   2.9   4:27.71 simpleFoam
+   3366 minhclu+  20   0  492728 238720 148628 R  93.8   3.0   4:27.46 simpleFoam
+   3365 minhclu+  20   0  487480 236976 152116 R  91.4   3.0   4:30.42 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:15.40 mem_monitor.sh
+    604 prometh+  20   0 1613448  24204  15088 S   4.4   0.3   0:37.89 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:44.21 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:14.84 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.4   0.2   0:08.64 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.47 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:00.99 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.53 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.43 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:01.15 kworker/u16:3-rpciod
+   3739 root      20   0       0      0      0 I   0.2   0.0   0:00.01 kworker/0:0-events
+
+top - 15:22:54 up 35 min,  1 user,  load average: 4.33, 2.87, 1.43
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.9 us, 18.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 77.9 us, 21.9 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.8 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.4 us, 23.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6723.1 free,    600.4 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7219.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  494044 240396 148988 R  98.0   3.0   4:35.45 simpleFoam
+   3363 minhclu+  20   0  487580 233156 148504 R  97.8   2.9   4:32.63 simpleFoam
+   3365 minhclu+  20   0  488092 237588 152116 R  96.4   3.0   4:35.27 simpleFoam
+   3366 minhclu+  20   0  490020 236012 148628 R  93.8   2.9   4:32.18 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:15.64 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:44.35 python3
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.56 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:01.02 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.49 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.45 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.17 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.38 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.84 sshd-session
+   3182 root      20   0  879296   6460   5372 S   0.2   0.1   0:00.06 slurmstepd
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.64 top
+
+top - 15:22:59 up 35 min,  1 user,  load average: 4.30, 2.89, 1.44
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.7 us, 18.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 80.0 us, 19.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.1 us, 21.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.4 us, 23.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6727.7 free,    595.8 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  493432 231752 148988 R  98.0   2.9   4:40.36 simpleFoam
+   3365 minhclu+  20   0  487184 236680 152116 R  95.4   3.0   4:40.05 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  94.2   2.9   4:37.35 simpleFoam
+   3366 minhclu+  20   0  489112 235104 148628 R  93.6   2.9   4:36.87 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:15.87 mem_monitor.sh
+    604 prometh+  20   0 1613448  24128  15088 S   4.2   0.3   0:38.10 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:44.48 python3
+    600 message+  20   0    8480   4680   3544 S   2.4   0.1   0:14.96 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.69 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.52 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.59 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.6   0.0   0:01.48 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.19 kworker/u16:3-rpciod
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.85 sshd-session
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.65 top
+
+top - 15:23:04 up 36 min,  1 user,  load average: 4.28, 2.91, 1.46
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.6 us, 19.4 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 78.1 us, 21.5 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 76.2 us, 23.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.6 us, 23.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6736.3 free,    587.2 used,    588.7 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7232.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  492360 238352 148628 R  98.2   3.0   4:41.80 simpleFoam
+   3364 minhclu+  20   0  487700 234052 148988 R  97.4   2.9   4:45.25 simpleFoam
+   3363 minhclu+  20   0  490908 236484 148504 R  97.0   3.0   4:42.22 simpleFoam
+   3365 minhclu+  20   0  492948 242444 152116 R  94.6   3.0   4:44.80 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:16.13 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   3.0   0.1   0:44.63 python3
+   2131 root      20   0       0      0      0 I   0.8   0.0   0:01.63 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:01.06 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.55 rcu_preempt
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.67 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.39 ksoftirqd/0
+     46 root      20   0       0      0      0 S   0.2   0.0   0:00.09 kcompactd1
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:01.49 kworker/u16:2-rpciod
+
+top - 15:23:09 up 36 min,  1 user,  load average: 4.26, 2.93, 1.47
+Tasks: 166 total,   6 running, 160 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 74.7 us, 19.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.4 si,  0.0 st   %Cpu1  : 78.8 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.6 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.6 us, 22.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6726.8 free,    596.7 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7223.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  492028 241524 152116 R  97.4   3.0   4:49.70 simpleFoam
+   3364 minhclu+  20   0  489212 235564 148988 R  95.4   2.9   4:50.05 simpleFoam
+   3363 minhclu+  20   0  491908 233764 148504 R  95.2   2.9   4:47.01 simpleFoam
+   3366 minhclu+  20   0  491840 237832 148628 R  93.6   3.0   4:46.51 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   5.2   0.0   0:16.39 mem_monitor.sh
+    604 prometh+  20   0 1613448  23996  15088 S   3.0   0.3   0:38.25 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:44.77 python3
+    600 message+  20   0    8480   4680   3544 S   1.2   0.1   0:15.02 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   0.6   0.2   0:08.72 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.58 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.66 kworker/u16:0-rpciod
+   2132 root      20   0       0      0      0 I   0.4   0.0   0:01.51 kworker/u16:2-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:01.08 kworker/u16:1-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.40 ksoftirqd/0
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.68 top
+
+top - 15:23:14 up 36 min,  1 user,  load average: 4.24, 2.95, 1.49
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.1 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 78.2 us, 21.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.6 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.0 us, 21.6 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6724.2 free,    599.3 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  489996 235572 148504 R  98.0   2.9   4:51.93 simpleFoam
+   3365 minhclu+  20   0  490196 239692 152116 R  97.6   3.0   4:54.60 simpleFoam
+   3364 minhclu+  20   0  492248 238600 148988 R  96.6   3.0   4:54.90 simpleFoam
+   3366 minhclu+  20   0  492740 238732 148628 R  93.8   3.0   4:51.22 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:16.65 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:44.90 python3
+   2358 root      20   0       0      0      0 I   1.0   0.0   0:01.13 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.69 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.60 rcu_preempt
+   2132 root      20   0       0      0      0 I   0.2   0.0   0:01.52 kworker/u16:2-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:01.20 kworker/u16:3-rpciod
+   3311 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.10 slurmstepd
+   3842 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/1:3-events_power_efficient
+
+top - 15:23:19 up 36 min,  1 user,  load average: 4.22, 2.97, 1.50
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 75.5 us, 19.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  5.2 si,  0.0 st   %Cpu1  : 77.1 us, 22.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 75.1 us, 24.7 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 74.3 us, 25.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6731.8 free,    591.8 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7228.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  493624 239200 148504 R  96.4   3.0   4:56.77 simpleFoam
+   3365 minhclu+  20   0  490812 240308 152116 R  96.4   3.0   4:59.44 simpleFoam
+   3364 minhclu+  20   0  489804 236156 148988 R  94.8   2.9   4:59.66 simpleFoam
+   3366 minhclu+  20   0  492444 238436 148628 R  91.8   3.0   4:55.83 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.0   0.0   0:16.90 mem_monitor.sh
+    604 prometh+  20   0 1613448  24252  15088 S   4.8   0.3   0:38.49 prometheus-node
+    600 message+  20   0    8480   4680   3544 S   2.8   0.1   0:15.16 dbus-daemon
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:45.03 python3
+      1 root      20   0   25100  14460  10420 S   1.2   0.2   0:08.78 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.63 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:01.16 kworker/u16:1-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.71 kworker/u16:0-writeback
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.22 kworker/u16:3-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.41 ksoftirqd/0
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.69 top
+   3974 root      20   0       0      0      0 I   0.2   0.0   0:00.01 kworker/u16:4-rpciod
+
+top - 15:23:24 up 36 min,  1 user,  load average: 4.28, 3.00, 1.52
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.5 us, 19.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.6 si,  0.0 st   %Cpu1  : 79.6 us, 20.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.8 us, 21.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 75.8 us, 24.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6734.3 free,    589.2 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7230.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  488188 233764 148504 R  98.2   2.9   5:01.71 simpleFoam
+   3365 minhclu+  20   0  487784 237280 152116 R  97.8   3.0   5:04.36 simpleFoam
+   3364 minhclu+  20   0  487404 233756 148988 R  96.2   2.9   5:04.50 simpleFoam
+   3366 minhclu+  20   0  486628 232620 148628 R  93.0   2.9   5:00.51 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.4   0.0   0:17.17 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:45.17 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.66 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.74 kworker/u16:0-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.25 kworker/u16:3-rpciod
+    666 root      20   0  341956  19372  16352 S   0.4   0.2   0:00.52 NetworkManager
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:01.18 kworker/u16:1-rpciod
+   3974 root      20   0       0      0      0 I   0.4   0.0   0:00.03 kworker/u16:4-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.70 top
+
+top - 15:23:29 up 36 min,  1 user,  load average: 4.34, 3.03, 1.54
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.5 us, 19.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  7.4 si,  0.0 st   %Cpu1  : 78.1 us, 21.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.8 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.2 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6723.6 free,    599.9 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7219.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488080 237576 152116 R  95.8   3.0   5:09.17 simpleFoam
+   3363 minhclu+  20   0  487580 233156 148504 R  95.6   2.9   5:06.51 simpleFoam
+   3364 minhclu+  20   0  494332 240684 148988 R  94.2   3.0   5:09.23 simpleFoam
+   3366 minhclu+  20   0  494848 240840 148628 R  92.4   3.0   5:05.15 simpleFoam
+    604 prometh+  20   0 1613448  24396  15088 S   5.2   0.3   0:38.75 prometheus-node
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:17.40 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:45.31 python3
+    600 message+  20   0    8480   4680   3544 S   2.6   0.1   0:15.29 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.6   0.2   0:08.86 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.69 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.6   0.0   0:01.77 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:01.20 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.27 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.4   0.1   0:00.72 top
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.42 ksoftirqd/0
+    598 avahi     20   0    5844   3356   3016 S   0.2   0.0   0:00.25 avahi-daemon
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.86 sshd-session
+
+top - 15:23:34 up 36 min,  1 user,  load average: 4.31, 3.05, 1.55
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 75.8 us, 17.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 79.0 us, 21.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.6 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 79.0 us, 20.6 sy,  0.0 ni,  0.2 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6724.1 free,    599.4 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  493136 239488 148988 R  98.6   3.0   5:14.18 simpleFoam
+   3363 minhclu+  20   0  492432 238008 148504 R  98.4   3.0   5:11.45 simpleFoam
+   3365 minhclu+  20   0  491720 241216 152116 R  97.8   3.0   5:14.08 simpleFoam
+   3366 minhclu+  20   0  490572 236564 148628 R  92.4   3.0   5:09.79 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:17.64 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:45.45 python3
+   2131 root      20   0       0      0      0 I   0.8   0.0   0:01.81 kworker/u16:0-rpciod
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.72 rcu_preempt
+   3974 root      20   0       0      0      0 I   0.6   0.0   0:00.06 kworker/u16:4-rpciod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.43 ksoftirqd/0
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:01.21 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.2   0.0   0:01.28 kworker/u16:3-rpciod
+
+top - 15:23:39 up 36 min,  1 user,  load average: 4.37, 3.08, 1.57
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.5 us, 21.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 80.2 us, 19.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.6 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.3 us, 21.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6732.4 free,    591.1 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7228.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3364 minhclu+  20   0  489824 236176 148988 R  97.8   2.9   5:19.09 simpleFoam
+   3363 minhclu+  20   0  540504 237456 148568 R  96.0   3.0   5:16.27 simpleFoam
+   3366 minhclu+  20   0  491748 237740 148628 R  94.0   3.0   5:14.51 simpleFoam
+   3365 minhclu+  20   0  485668 235292 152116 R  93.8   2.9   5:18.79 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.8   0.0   0:17.88 mem_monitor.sh
+    604 prometh+  20   0 1613448  24064  15088 S   3.4   0.3   0:38.92 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:45.58 python3
+    600 message+  20   0    8480   4680   3544 S   1.8   0.1   0:15.38 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.91 systemd
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:01.24 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.31 kworker/u16:3-rpciod
+   3974 root      20   0       0      0      0 I   0.6   0.0   0:00.09 kworker/u16:4-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.74 rcu_preempt
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.44 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.87 sshd-session
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.73 top
+   3739 root      20   0       0      0      0 I   0.2   0.0   0:00.02 kworker/0:0-events_power_efficient
+
+top - 15:23:44 up 36 min,  1 user,  load average: 4.42, 3.11, 1.59
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.3 us, 19.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.6 si,  0.0 st   %Cpu1  : 76.2 us, 23.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.2 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.8 us, 22.0 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6724.2 free,    599.3 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3363 minhclu+  20   0  494536 240112 148504 R  98.2   3.0   5:21.20 simpleFoam
+   3364 minhclu+  20   0  493464 239816 148988 R  98.0   3.0   5:24.01 simpleFoam
+   3365 minhclu+  20   0  488400 237896 152116 R  96.8   3.0   5:23.65 simpleFoam
+   3366 minhclu+  20   0  492596 238588 148628 R  93.2   3.0   5:19.19 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.8   0.0   0:18.17 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:45.72 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.77 rcu_preempt
+   3974 root      20   0       0      0      0 I   0.6   0.0   0:00.12 kworker/u16:4-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.83 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.4   0.0   0:01.26 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.4   0.0   0:01.33 kworker/u16:3-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.74 top
+   3842 root      20   0       0      0      0 I   0.2   0.0   0:00.03 kworker/1:3-events
+
+top - 15:23:49 up 36 min,  1 user,  load average: 4.46, 3.15, 1.61
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.1 us, 22.5 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  5.4 si,  0.0 st   %Cpu1  : 78.0 us, 21.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 77.0 us, 23.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 76.3 us, 23.5 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6723.9 free,    599.6 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7220.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  488696 238192 152116 R  97.0   3.0   5:28.52 simpleFoam
+   3364 minhclu+  20   0  487700 234052 148988 R  96.0   2.9   5:28.83 simpleFoam
+   3366 minhclu+  20   0  492432 238424 148628 R  95.0   3.0   5:23.96 simpleFoam
+   3363 minhclu+  20   0  493624 239200 148504 R  94.4   3.0   5:25.94 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:18.40 mem_monitor.sh
+    604 prometh+  20   0 1613448  23960  15088 S   3.4   0.3   0:39.09 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:45.86 python3
+    600 message+  20   0    8480   4680   3544 S   1.0   0.1   0:15.43 dbus-daemon
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.80 rcu_preempt
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.36 kworker/u16:3-rpciod
+   3974 root      20   0       0      0      0 I   0.6   0.0   0:00.15 kworker/u16:4-rpciod
+      1 root      20   0   25100  14460  10420 S   0.4   0.2   0:08.93 systemd
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.45 ksoftirqd/0
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:01.84 kworker/u16:0-rpciod
+   2358 root      20   0       0      0      0 I   0.2   0.0   0:01.27 kworker/u16:1-rpciod
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.75 top
+
+top - 15:23:54 up 36 min,  1 user,  load average: 4.51, 3.18, 1.63
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 71.8 us, 21.8 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.2 si,  0.0 st   %Cpu1  : 80.2 us, 19.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.8 us, 20.6 sy,  0.0 ni,  0.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.2 us, 22.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6732.1 free,    591.4 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7228.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  490016 236008 148628 R  98.4   2.9   5:28.90 simpleFoam
+   3363 minhclu+  20   0  487280 232856 148504 R  98.0   2.9   5:30.86 simpleFoam
+   3364 minhclu+  20   0  487996 234348 148988 R  96.0   2.9   5:33.65 simpleFoam
+   3365 minhclu+  20   0  488092 237588 152116 R  93.6   3.0   5:33.22 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   5.2   0.0   0:18.66 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:46.00 python3
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.83 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:01.30 kworker/u16:1-rpciod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.39 kworker/u16:3-rpciod
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.86 kworker/u16:0-rpciod
+   3182 root      20   0  879296   6460   5372 S   0.2   0.1   0:00.07 slurmstepd
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.76 top
+   3974 root      20   0       0      0      0 I   0.2   0.0   0:00.16 kworker/u16:4-rpciod
+
+top - 15:23:59 up 36 min,  1 user,  load average: 4.47, 3.19, 1.64
+Tasks: 167 total,   5 running, 162 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 73.0 us, 21.0 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  5.6 si,  0.0 st   %Cpu1  : 77.5 us, 22.3 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 79.6 us, 20.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 77.2 us, 22.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6723.3 free,    600.2 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7219.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3365 minhclu+  20   0  494132 243628 152116 R  96.8   3.0   5:38.08 simpleFoam
+   3364 minhclu+  20   0  489200 235552 148988 R  96.2   2.9   5:38.48 simpleFoam
+   3366 minhclu+  20   0  490876 236868 148628 R  94.0   3.0   5:33.62 simpleFoam
+   3363 minhclu+  20   0  488188 233764 148504 R  93.4   2.9   5:35.55 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 S   4.6   0.0   0:18.89 mem_monitor.sh
+    604 prometh+  20   0 1613448  23816  15088 S   4.0   0.3   0:39.29 prometheus-node
+    602 root      20   0   18512  11232   6656 S   2.6   0.1   0:46.13 python3
+    600 message+  20   0    8480   4680   3544 S   2.2   0.1   0:15.54 dbus-daemon
+      1 root      20   0   25100  14460  10420 S   1.0   0.2   0:08.98 systemd
+     15 root      20   0       0      0      0 I   0.6   0.0   0:02.86 rcu_preempt
+   2358 root      20   0       0      0      0 I   0.6   0.0   0:01.33 kworker/u16:1-nfsiod
+   3118 root      20   0       0      0      0 I   0.6   0.0   0:01.42 kworker/u16:3-rpciod
+   3974 root      20   0       0      0      0 I   0.4   0.0   0:00.18 kworker/u16:4-xprtiod
+     14 root      20   0       0      0      0 S   0.2   0.0   0:00.46 ksoftirqd/0
+    869 minhclu+  20   0   21708   7216   5248 S   0.2   0.1   0:00.88 sshd-session
+   2131 root      20   0       0      0      0 I   0.2   0.0   0:01.87 kworker/u16:0-rpciod
+   3327 root      20   0  878208   6332   5244 S   0.2   0.1   0:00.08 slurmstepd
+
+top - 15:24:04 up 37 min,  1 user,  load average: 4.59, 3.24, 1.66
+Tasks: 166 total,   6 running, 160 sleeping,   0 stopped,   0 zombie
+%Cpu0  : 72.4 us, 20.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  6.8 si,  0.0 st   %Cpu1  : 78.6 us, 21.2 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+%Cpu2  : 78.2 us, 21.6 sy,  0.0 ni,  0.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st   %Cpu3  : 78.0 us, 21.6 sy,  0.0 ni,  0.4 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7819.7 total,   6730.5 free,    593.0 used,    588.8 buff/cache       MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.   7226.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3366 minhclu+  20   0  490920 236912 148628 R  98.4   3.0   5:38.56 simpleFoam
+   3365 minhclu+  20   0  492028 241524 152116 R  97.8   3.0   5:42.99 simpleFoam
+   3364 minhclu+  20   0  489512 235864 148988 R  96.4   2.9   5:43.32 simpleFoam
+   3363 minhclu+  20   0  493624 239200 148504 R  93.6   3.0   5:40.25 simpleFoam
+   3197 minhclu+  20   0    7692   3940   2908 R   5.6   0.0   0:19.17 mem_monitor.sh
+    602 root      20   0   18512  11232   6656 S   2.8   0.1   0:46.27 python3
+   2358 root      20   0       0      0      0 I   0.8   0.0   0:01.37 kworker/u16:1-rpciod
+     15 root      20   0       0      0      0 I   0.4   0.0   0:02.88 rcu_preempt
+   2131 root      20   0       0      0      0 I   0.4   0.0   0:01.89 kworker/u16:0-rpciod
+   3974 root      20   0       0      0      0 I   0.4   0.0   0:00.20 kworker/u16:4-rpciod
+   3151 root      20   0       0      0      0 I   0.2   0.0   0:00.04 kworker/3:1-events_power_efficient
+   3329 minhclu+  20   0   10152   5352   3328 R   0.2   0.1   0:00.77 top
