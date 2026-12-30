@@ -137,7 +137,7 @@ The solver ran on cpu0 of each node.
   about 9.5 times as many MPI calls.
 - **The computing got less efficient too.** Outside MPI, each rank spent about 252 s in `3n3c` and
   196 s in `3n12c`. Four times the cores would ideally bring that down to about 63 s. The likely
-  cause is the shared path to memory, tested in [WHY_3_CORES_BEAT_12.md](WHY_3_CORES_BEAT_12.md).
+  cause is that a Pi's four cores share one path to memory, but these runs did not test that.
 
 **Recommendation:** use 3 nodes with 1 rank each for this case.
 
